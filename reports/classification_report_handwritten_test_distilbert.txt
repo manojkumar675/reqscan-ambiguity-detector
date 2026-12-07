@@ -1,0 +1,14 @@
+Model: DistilBERT | Split: handwritten_test (n=80)
+Accuracy: 0.9625 | Macro-F1: 0.9628
+
+              precision    recall  f1-score   support
+
+       Clear     1.0000    1.0000    1.0000        20
+       Vague     0.9048    0.9500    0.9268        20
+  Subjective     0.9500    0.9500    0.9500        20
+  Incomplete     1.0000    0.9500    0.9744        20
+
+    accuracy                         0.9625        80
+   macro avg     0.9637    0.9625    0.9628        80
+weighted avg     0.9637    0.9625    0.9628        80
+
