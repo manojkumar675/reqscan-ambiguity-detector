@@ -1,0 +1,36 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Databases & runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Large transformer weights (exceed GitHub limits; regenerate via python models/train_distilbert.py)
+models/distilbert/
+
+# Logs & task outputs
+logs/
+*.log
+*.tmp
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+data/raw/promise_preview.txt

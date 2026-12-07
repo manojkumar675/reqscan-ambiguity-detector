@@ -1,0 +1,26 @@
+# Core Data & Numerical Computing
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+
+# Machine Learning & Transformers
+scikit-learn==1.8.0
+joblib==1.5.3
+torch==2.11.0
+transformers==5.5.0
+
+# NLP & Text Similarity
+spacy==3.8.18
+rapidfuzz==3.14.5
+
+# Document Extraction (PDF & TXT)
+pymupdf==2.2
+
+# Visualization & Dashboard
+matplotlib==3.10.9
+seaborn==0.13.2
+streamlit==1.56.0
+
+# Testing & Dataset Fetch
+pytest==9.2.0
+requests==2.33.1
