@@ -1,0 +1,81 @@
+id,text,label,source,domain,pattern_group,avoids_obvious_keywords
+HW-0001,API Gateway Route /v1/payments must enforce idempotency keys via UUIDv4 headers and return HTTP 409 on payload mismatch within 150 ms.,Clear,handwritten,banking,hw_clr_01,False
+HW-0002,Nightly database backups of the clinical EHR cluster shall complete between 01:00 and 03:00 UTC using AES-256 encryption with automated restore drills every Sunday.,Clear,handwritten,healthcare,hw_clr_02,False
+HW-0003,Cart discount stacking is strictly prohibited; applying a second promo code replaces the active code and recalculates subtotal to two decimal places.,Clear,handwritten,e-commerce,hw_clr_03,False
+HW-0004,Canvas gradebook synchronization via REST API shall complete within 30 seconds for sections up to 250 enrolled learners.,Clear,handwritten,education,hw_clr_04,False
+HW-0005,BLE beacons mounted on hospital infusion carts must broadcast Eddystone-UID frames every 500 milliseconds at -12 dBm TX power.,Clear,handwritten,iot,hw_clr_05,False
+HW-0006,Passwordless magic login tokens generated for customer accounts shall be 256-bit random values valid for a single use within 10 minutes.,Clear,handwritten,enterprise_it,hw_clr_06,False
+HW-0007,"When Kubernetes pod CPU utilization exceeds 75% for 120 consecutive seconds, the HorizontalPodAutoscaler shall scale replicas up to a ceiling of 16.",Clear,handwritten,enterprise_it,hw_clr_07,False
+HW-0008,ACH return codes R01 and R09 received from the Federal Reserve gateway must automatically mark the linked funding bank unverified within 60 seconds.,Clear,handwritten,banking,hw_clr_08,False
+HW-0009,Emergency triage bracelets printed with QR barcodes must scan accurately at distances between 10 cm and 35 cm under 300-lux fluorescent lighting.,Clear,handwritten,healthcare,hw_clr_09,False
+HW-0010,Marketplace vendor settlement CSV reports shall follow ISO 8601 date formatting and balance gross sales minus fees and refunds to exact cent precision.,Clear,handwritten,e-commerce,hw_clr_10,False
+HW-0011,Exam proctoring clients must upload 1-frame-per-second JPEG snapshots over HTTPS and retain encrypted archives for exactly 45 days post-exam.,Clear,handwritten,education,hw_clr_11,False
+HW-0012,Smart meter firmware partitions shall allocate 512 KB each for A/B slots and verify CRC-32 plus Ed25519 signatures prior to swap.,Clear,handwritten,iot,hw_clr_12,False
+HW-0013,"Every failed login attempt increments a per-account counter, and five consecutive failures within 15 minutes lock the account for 30 minutes.",Clear,handwritten,enterprise_it,hw_clr_kl_01,True
+HW-0014,Uploaded DICOM images exceeding 50 MB or failing CRC-32 verification must be rejected with HTTP status 422 before storage.,Clear,handwritten,healthcare,hw_clr_kl_02,True
+HW-0015,Nightly reconciliation compares ledger entries against settlement files by UTC date and halts payout dispatch if any net variance exceeds $0.01.,Clear,handwritten,banking,hw_clr_kl_03,True
+HW-0016,"When room CO2 concentration reaches or exceeds 1,200 ppm for two consecutive 60-second readings, the HVAC controller opens the fresh-air damper to 100%.",Clear,handwritten,iot,hw_clr_kl_04,True
+HW-0017,Student grade exports must encode UTF-8 CSV using RFC 4180 quoting and exclude withdrawn enrollments whose drop timestamp precedes the census date.,Clear,handwritten,education,hw_clr_kl_05,True
+HW-0018,The REST endpoint POST /v2/orders must return an idempotent 201 Created JSON payload containing order_id within 400 ms at the 95th percentile under 200 RPS.,Clear,handwritten,e-commerce,hw_clr_kl_06,True
+HW-0019,All PHI fields stored in PostgreSQL must be encrypted at rest with AES-256-GCM using keys rotated every 90 days via the KMS.,Clear,handwritten,healthcare,hw_clr_kl_07,True
+HW-0020,"If the primary GNSS fix is lost for more than 3.0 seconds while speed exceeds 5 km/h, the tracker logs event code E-GNSS-04 and switches to cellular triangulation.",Clear,handwritten,iot,hw_clr_kl_08,True
+HW-0021,The Kubernetes ingress controller must route incoming microservices traffic quickly during traffic bursts.,Vague,handwritten,enterprise_it,hw_vag_01,False
+HW-0022,Claims adjudication batch pipelines need to run efficiently overnight without consuming excessive cluster RAM.,Vague,handwritten,healthcare,hw_vag_02,False
+HW-0023,Instant payout endpoints should process debit-card disbursements fast enough for gig workers.,Vague,handwritten,banking,hw_vag_03,False
+HW-0024,Catalog elastic search clusters must maintain high performance across multiple storefront languages.,Vague,handwritten,e-commerce,hw_vag_04,False
+HW-0025,Live classroom breakout audio ought to remain clear with minimal latency for distant learners.,Vague,handwritten,education,hw_vag_05,False
+HW-0026,Industrial gateway MQTT brokers need to absorb large numbers of concurrent telemetry bursts reliably.,Vague,handwritten,iot,hw_vag_06,False
+HW-0027,Compliance PDF exports for quarterly audits must render within an acceptable time.,Vague,handwritten,banking,hw_vag_07,False
+HW-0028,Remote patient monitoring dashboards shall refresh arrhythmia alerts in a timely manner.,Vague,handwritten,healthcare,hw_vag_08,False
+HW-0029,Warehouse handheld scanners ought to maintain sufficient battery charge across typical shifts.,Vague,handwritten,e-commerce,hw_vag_09,False
+HW-0030,Autograder workers need adequate CPU headroom to evaluate several hundred concurrent notebooks.,Vague,handwritten,education,hw_vag_10,False
+HW-0031,Smart-grid phase monitors must transmit frequency anomalies rapidly to regional control rooms.,Vague,handwritten,iot,hw_vag_11,False
+HW-0032,Distributed cache invalidations should propagate quickly across edge points of presence.,Vague,handwritten,enterprise_it,hw_vag_12,False
+HW-0033,Search indexing overhead must stay modest during nightly bulk imports.,Vague,handwritten,enterprise_it,hw_vag_kl_01,True
+HW-0034,The telemetry broker shall sustain healthy throughput across concurrent device bursts.,Vague,handwritten,iot,hw_vag_kl_02,True
+HW-0035,Database failover needs to wrap up shortly after primary node loss.,Vague,handwritten,banking,hw_vag_kl_03,True
+HW-0036,Memory footprint during batch scoring should remain lean on edge gateways.,Vague,handwritten,iot,hw_vag_kl_04,True
+HW-0037,Packet retransmission backoff must escalate gradually under congestion.,Vague,handwritten,enterprise_it,hw_vag_kl_05,True
+HW-0038,The mobile checkout flow ought to feel snappy on mid-range handsets.,Vague,handwritten,e-commerce,hw_vag_kl_06,True
+HW-0039,Background sync jobs will consume negligible battery over an overnight cycle.,Vague,handwritten,healthcare,hw_vag_kl_07,True
+HW-0040,Alert notifications must arrive promptly once an anomaly triggers.,Vague,handwritten,education,hw_vag_kl_08,True
+HW-0041,The developer API documentation portal needs an intuitive layout that engineers find pleasant to explore.,Subjective,handwritten,enterprise_it,hw_subj_01,False
+HW-0042,Patient discharge summaries printed on ward printers must look professional and reassuring.,Subjective,handwritten,healthcare,hw_subj_02,False
+HW-0043,Retail wealth mobile screens ought to feel simple and convenient for novice investors.,Subjective,handwritten,banking,hw_subj_03,False
+HW-0044,Holiday promotional landing pages must appear vibrant and attractive to impulse shoppers.,Subjective,handwritten,e-commerce,hw_subj_04,False
+HW-0045,Freshman course planners should feature a user-friendly design easy to learn without guidance.,Subjective,handwritten,education,hw_subj_05,False
+HW-0046,Smart speaker setup flows need to feel effortless and self-explanatory out of the box.,Subjective,handwritten,iot,hw_subj_06,False
+HW-0047,"Admin security audit consoles must present threat graphs in a clean, modern style.",Subjective,handwritten,enterprise_it,hw_subj_07,False
+HW-0048,"Telehealth mobile check-ins ought to carry a warm, friendly tone for anxious patients.",Subjective,handwritten,healthcare,hw_subj_08,False
+HW-0049,"Commercial banking portals shall present multi-currency wires in a neat, naturally understandable hierarchy.",Subjective,handwritten,banking,hw_subj_09,False
+HW-0050,Marketplace seller analytics should look appealing and fun rather than overly dense.,Subjective,handwritten,e-commerce,hw_subj_10,False
+HW-0051,Digital graduation diplomas must look dignified and visually impressive when shared online.,Subjective,handwritten,education,hw_subj_11,False
+HW-0052,Connected dashcam companion apps ought to make video trimming smooth and enjoyable.,Subjective,handwritten,iot,hw_subj_12,False
+HW-0053,"The onboarding wizard shall project a trustworthy, polished brand tone.",Subjective,handwritten,banking,hw_subj_kl_01,True
+HW-0054,Error dialogs must sound empathetic rather than overly technical to patients.,Subjective,handwritten,healthcare,hw_subj_kl_02,True
+HW-0055,Dashboard color palettes should harmonize cleanly across dark and light modes.,Subjective,handwritten,enterprise_it,hw_subj_kl_03,True
+HW-0056,Course authoring screens need an uncluttered layout that instructors enjoy using.,Subjective,handwritten,education,hw_subj_kl_04,True
+HW-0057,Voice prompts in the smart thermostat must feel natural and non-intrusive.,Subjective,handwritten,iot,hw_subj_kl_05,True
+HW-0058,PDF invoices generated for enterprise buyers ought to look executive-ready.,Subjective,handwritten,e-commerce,hw_subj_kl_06,True
+HW-0059,Navigation breadcrumbs should follow common-sense mental models for new clerks.,Subjective,handwritten,enterprise_it,hw_subj_kl_07,True
+HW-0060,Visual transitions between chart filters must appear refined and tasteful.,Subjective,handwritten,e-commerce,hw_subj_kl_08,True
+HW-0061,Microservice circuit breakers shall shed non-critical traffic if necessary during regional outages.,Incomplete,handwritten,enterprise_it,hw_inc_01,False
+HW-0062,Clinical genetic counselors may export raw variant files when required by external tumor boards.,Incomplete,handwritten,healthcare,hw_inc_02,False
+HW-0063,High-risk forex settlements must trigger secondary compliance holds under suitable conditions.,Incomplete,handwritten,banking,hw_inc_03,False
+HW-0064,"Storefront catalog feeds shall capture clothing attributes including SKU, fabric, sizing, care notes, etc.",Incomplete,handwritten,e-commerce,hw_inc_04,False
+HW-0065,Exact storage retention rules for proctoring video archives remain TBD pending legal review.,Incomplete,handwritten,education,hw_inc_05,False
+HW-0066,Autonomous warehouse robots shall yield right-of-way or pause operations as appropriate near human staff.,Incomplete,handwritten,iot,hw_inc_06,False
+HW-0067,Webhook delivery endpoints must downgrade TLS ciphers only where possible for legacy banking partners.,Incomplete,handwritten,banking,hw_inc_07,False
+HW-0068,Hospital disaster mode shall disable non-core telemetry streams as needed to protect ICU bandwidth.,Incomplete,handwritten,healthcare,hw_inc_08,False
+HW-0069,Marketplace loyalty points will expire or convert to store credit depending on account standing.,Incomplete,handwritten,e-commerce,hw_inc_09,False
+HW-0070,Instructors may override autograder test weights in the [course policy] configuration tab.,Incomplete,handwritten,education,hw_inc_10,False
+HW-0071,"Edge gateways shall purge stale local diagnostic dumps, temporary logs, core snapshots, and so on.",Incomplete,handwritten,iot,hw_inc_11,False
+HW-0072,Enterprise SSO login flows must enforce adaptive step-up challenges under suspicious circumstances.,Incomplete,handwritten,enterprise_it,hw_inc_12,False
+HW-0073,The payment service shall retry failed settlements until the gateway stabilizes.,Incomplete,handwritten,banking,hw_inc_kl_01,True
+HW-0074,Access tokens for external partners shall expire after an organization-specific grace period.,Incomplete,handwritten,enterprise_it,hw_inc_kl_02,True
+HW-0075,Sensor readings falling outside normal operating bounds must be quarantined.,Incomplete,handwritten,iot,hw_inc_kl_03,True
+HW-0076,The system shall escalate unresolved support tickets to senior staff.,Incomplete,handwritten,e-commerce,hw_inc_kl_04,True
+HW-0077,Offline mobile edits will be reconciled upon reconnection.,Incomplete,handwritten,healthcare,hw_inc_kl_05,True
+HW-0078,The payroll module must withhold regional taxes for eligible contractors.,Incomplete,handwritten,banking,hw_inc_kl_06,True
+HW-0079,Audit records shall be archived to cold storage prior to permanent purging.,Incomplete,handwritten,enterprise_it,hw_inc_kl_07,True
+HW-0080,Firmware updates can be deferred by fleet operators.,Incomplete,handwritten,iot,hw_inc_kl_08,True

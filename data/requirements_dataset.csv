@@ -1,0 +1,801 @@
+id,text,label,source,domain,pattern_group,origin_ref
+REQ-0001,The system shall refresh the display every 60 seconds.,Clear,public,enterprise_it,pub_promise_p1_refresh,PROMISE_NFR:row_0
+REQ-0002,The search results shall be returned no later 30 seconds after the user has entered the search criteria,Clear,public,real_estate,pub_promise_p2_latency,PROMISE_NFR:row_37
+REQ-0003,The CMA report shall be returned no later 60 seconds after the user has entered the CMA report criteria.,Clear,public,real_estate,pub_promise_p2_latency,PROMISE_NFR:row_39
+REQ-0004,The product shall synchronize with the office system every hour.,Clear,public,real_estate,pub_promise_p2_sync,PROMISE_NFR:row_41
+REQ-0005,Out of 1000 accesses to the system the system is available 999 times.,Clear,public,real_estate,pub_promise_p2_avail,PROMISE_NFR:row_43
+REQ-0006,The product shall be able support 1000 simultaneous users.,Clear,public,real_estate,pub_promise_p2_concur,PROMISE_NFR:row_49
+REQ-0007,The number of mistakes noted by the students shall be decreased by 50% in the first year.,Clear,public,healthcare,pub_promise_p3_mistake,PROMISE_NFR:row_71
+REQ-0008,The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.,Clear,public,education,pub_promise_p3_latency,PROMISE_NFR:row_77
+REQ-0009,The system shall achieve 95% up time.,Clear,public,education,pub_promise_p3_uptime,PROMISE_NFR:row_79
+REQ-0010,The system shall cater to 10 simultaneous users from 9am to 5pm.,Clear,public,education,pub_promise_p3_concur,PROMISE_NFR:row_81
+REQ-0011,Classes for a given cohort shall not conflict with regards to the time and day that they are offered.,Clear,public,education,pub_promise_p3_conflict,PROMISE_NFR:row_119
+REQ-0012,Program Administrators/Nursing Staff Members shall be able to cancel a clinical lab section only if there are no students registered for that clinical lab section.,Clear,public,education,pub_promise_p3_cancel,PROMISE_NFR:row_127
+REQ-0013,The maximum wait time for a user navigating from one screen to another within the Disputes application shall be no more than 5 seconds.,Clear,public,banking,pub_promise_p4_nav,PROMISE_NFR:row_153
+REQ-0014,The Disputes application shall support 350 concurrent users without any degradation of performance in the application.,Clear,public,banking,pub_promise_p4_concur,PROMISE_NFR:row_154
+REQ-0015,If a user account is revoked it can only be re-instantiated by the System Administrator.,Clear,public,banking,pub_promise_p4_revoke,PROMISE_NFR:row_167
+REQ-0016,The Disputes System must prevent external users from requesting original receipts. Requests for original receipts are restricted to internal users.,Clear,public,banking,pub_promise_p4_receipt,PROMISE_NFR:row_187
+REQ-0017,The Disputes System shall prevent the creation of duplicate dispute requests 100% of the time.,Clear,public,banking,pub_promise_p4_dup,PROMISE_NFR:row_191
+REQ-0018,Any disputes cases that have been closed for over 6 months must be purged from the online disputes database.,Clear,public,banking,pub_promise_p4_purge,PROMISE_NFR:row_201
+REQ-0019,The search for recycled parts shall take no longer than 15 seconds. The search results shall be returned in under 15 seconds.,Clear,public,automotive,pub_promise_p5_search,PROMISE_NFR:row_215
+REQ-0020,The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.,Clear,public,automotive,pub_promise_p5_uptime,PROMISE_NFR:row_220
+REQ-0021,The search radius shall be between 1 and 30 miles,Clear,public,automotive,pub_promise_p5_radius,PROMISE_NFR:row_243
+REQ-0022,The ratings shall be from a scale of 1-10,Clear,public,automotive,pub_promise_p5_scale,PROMISE_NFR:row_271
+REQ-0023,The response shall be fast enough to avoid interrupting the user's flow of thought. 90% of tasks shall complete within 5 seconds. 98% of tasks shall complete within 8 seconds.,Clear,public,enterprise_it,pub_promise_p6_compound,PROMISE_NFR:row_291
+REQ-0024,Aside from server failure the software product shall achieve 99.99% up time.,Clear,public,enterprise_it,pub_promise_p6_uptime,PROMISE_NFR:row_292
+REQ-0025,Recreation of Inventory Quantity Adjustment for the period of previous 30 days shall take no more than 30min.,Clear,public,enterprise_it,pub_promise_p7_recreate,PROMISE_NFR:row_349
+REQ-0026,Administrator shall be able to activate a pre-paid card via the Administration section in under 5 seconds.,Clear,public,e-commerce,pub_promise_p8_activate,PROMISE_NFR:row_372
+REQ-0027,Users should only have to navigate through a maximum of 4 pages to create an account with the website.,Clear,public,e-commerce,pub_promise_p8_clicks,PROMISE_NFR:row_387
+REQ-0028,No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,Clear,public,education,pub_promise_p9_lead,PROMISE_NFR:row_465
+REQ-0029,The product shall remove players who have been inactive for 24 hours from the list of players.,Clear,public,gaming,pub_promise_p10_inactive,PROMISE_NFR:row_507
+REQ-0030,On a 56k connection the system response time for all operations must be no more than 6 seconds 90% of the time.,Clear,public,telecom,pub_promise_p11_conn,PROMISE_NFR:row_543
+REQ-0031,The product shall process messages within 2 seconds.The product shall have a maximum message processing time of 2 seconds,Clear,public,enterprise_it,pub_promise_p12_msg,PROMISE_NFR:row_560
+REQ-0032,The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,Clear,public,gaming,pub_promise_p14_board,PROMISE_NFR:row_598
+REQ-0033,The application shall have a downtime of at most 10 minutes per year.,Clear,public,gaming,pub_promise_p14_downtime,PROMISE_NFR:row_604
+REQ-0034,The THEMAS system shall ensure the temperature reported by a given thermostat shall not exceed a maximum deviation value of 3 degrees Fahrenheit.,Clear,public,iot,pub_pure_themas_temp,PURE:1998 - themas.xml
+REQ-0035,The train running number shall consist of a maximum of 8 numeric digits.,Clear,public,iot,pub_pure_ertms_digits,PURE:2007-ertms.xml
+REQ-0036,The product shall respond fast to keep up-to-date data in the display.,Vague,public,enterprise_it,pub_promise_p1_fast,PROMISE_NFR:row_7
+REQ-0037,The product shall produce search results in an acceptable time,Vague,public,real_estate,pub_promise_p2_accept,PROMISE_NFR:row_36
+REQ-0038,The product shall synchronize contacts and appointments in an acceptable time.,Vague,public,real_estate,pub_promise_p2_accept,PROMISE_NFR:row_40
+REQ-0039,The product shall be able to support multiple remote users,Vague,public,real_estate,pub_promise_p2_multi,PROMISE_NFR:row_48
+REQ-0040,Staff members shall be able to complete a set of tasks in a timely manner.,Vague,public,healthcare,pub_promise_p3_timely,PROMISE_NFR:row_76
+REQ-0041,The system shall have basic data integrity checking to reduce the possibility of incorrect or invalid data being introduced.,Vague,public,healthcare,pub_promise_p3_integrity,PROMISE_NFR:row_97
+REQ-0042,The system shall be built such that it is as secure as possible from malicious interference.,Vague,public,healthcare,pub_promise_p3_secure,PROMISE_NFR:row_99
+REQ-0043,The Disputes System will facilitate direct data entry of a dispute case via a user interface that supports real time responses to the users.,Vague,public,banking,pub_promise_p4_realtime,PROMISE_NFR:row_179
+REQ-0044,The system shall prevent malicious attacks including denial of service.,Vague,public,automotive,pub_promise_p5_dos,PROMISE_NFR:row_235
+REQ-0045,The product will allow priviledged users to view meeting schedules in multiple reporting views.,Vague,public,enterprise_it,pub_promise_p6_multi,PROMISE_NFR:row_344
+REQ-0046,The product shall able to handle a large number of games simultaneously.,Vague,public,gaming,pub_promise_p10_large,PROMISE_NFR:row_496
+REQ-0047,The product shall be platform independent.The product shall enable access to any type of development environment and platform.,Vague,public,enterprise_it,pub_promise_p12_platform,PROMISE_NFR:row_567
+REQ-0048,The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.,Vague,public,enterprise_it,pub_promise_p12_platform,PROMISE_NFR:row_571
+REQ-0049,"The System must be able to display several entities (cases, suspects) simultaneously.",Vague,public,enterprise_it,pub_pure_cctns_several,PURE:0000 - cctns.xml
+REQ-0050,Frequently-executed System transactions must be designed so that they can be completed with a small number of interactions (e.g. mouse clicks).,Vague,public,enterprise_it,pub_pure_cctns_small,PURE:0000 - cctns.xml
+REQ-0051,The System must provide adequate response times for commonly performed functions under both standard and peak conditions,Vague,public,enterprise_it,pub_pure_cctns_adequate,PURE:0000 - cctns.xml
+REQ-0052,The system should be designed for access through browser-based systems and must impose minimal requirements on the client device,Vague,public,enterprise_it,pub_pure_cctns_minimal,PURE:0000 - cctns.xml
+REQ-0053,The system must support multiple types of communication services for remote access,Vague,public,enterprise_it,pub_pure_cctns_multi,PURE:0000 - cctns.xml
+REQ-0054,The system should run on multiple browsers,Vague,public,enterprise_it,pub_pure_cctns_multi,PURE:0000 - cctns.xml
+REQ-0055,Text quality: The quality of textual content with respect to spelling and grammar should be sufficient so as not to impede readability.,Vague,public,enterprise_it,pub_pure_cctns_sufficient,PURE:0000 - cctns.xml
+REQ-0056,"Supporting text skimming: Fast skimming of text should be supported by the provision of clear links, bulleted lists, highlighted keywords, logical headings, and short phrases and sentences.",Vague,public,enterprise_it,pub_pure_cctns_fast,PURE:0000 - cctns.xml
+REQ-0057,The THEMAS system shall only respond to temperatures that are within a reasonable value.,Vague,public,iot,pub_pure_themas_reasonable,PURE:1998 - themas.xml
+REQ-0058,"The TCS shall have the functionality to determine the location of items of interest within the payload field of view, and express these locations in coordinates acceptable for military applications. [SSS207]",Vague,public,iot,pub_pure_tcs_acceptable,PURE:1999 - tcs.xml
+REQ-0059,The TCS shall have sufficient throughput to support the processing requirements of the selected data link. [SSS382],Vague,public,iot,pub_pure_tcs_sufficient,PURE:1999 - tcs.xml
+REQ-0060,"Systems supporting OM should support multiple deployment options (e.g., client server, disconnected, and potentially web based).",Vague,public,healthcare,pub_pure_phin_multi,PURE:2005 - phin.xml
+REQ-0061,Systems supporting OM should allow for analytical searches based upon multiple criteria.,Vague,public,healthcare,pub_pure_phin_multi,PURE:2005 - phin.xml
+REQ-0062,Case investigation should be supported by reusable questionnaire libraries that use common terminology (where available) to maximize the efficiency of data exchange.,Vague,public,healthcare,pub_pure_phin_efficiency,PURE:2005 - phin.xml
+REQ-0063,"Data should be accessible for use with commonly available analytical tools (e.g., SAS, SPSS, EPI-INFO, MS Access, MS Excel, Crystal Reports).",Vague,public,healthcare,pub_pure_phin_commonly,PURE:2005 - phin.xml
+REQ-0064,The system will do periodic backups through a live internet connection.,Vague,public,e-commerce,pub_pure_gamma_periodic,PURE:0000 - gamma j.xml
+REQ-0065,Primary CDN has already acquired sufficient external resources.,Vague,public,enterprise_it,pub_pure_peering_sufficient,PURE:2008 - peering.xml
+REQ-0066,The system shall provide searching ability to the users to quickly find specific topic material through the online help tool.,Vague,public,enterprise_it,pub_pure_blit_quickly,PURE:2010-blitdraft.xml
+REQ-0067,4.3.9 The batteries to be used in the mobile equipment shall have sufficient capacity to support typical railway use. (M) Electromagnetic Compatibility,Vague,public,iot,pub_pure_eirene_sufficient,PURE:2007-eirene_fun_7-2.xml
+REQ-0068,5.2.3.44 It shall be possible to initiate tests of the radio to provide the driver with a reasonable level of certainty that the radio and MMI are working. (M),Vague,public,iot,pub_pure_eirene_reasonable,PURE:2007-eirene_fun_7-2.xml
+REQ-0069,12.3.1 The maximum length of a message segment shall be 96 characters. A message can include several segments. (M),Vague,public,iot,pub_pure_eirene_several,PURE:2007-eirene_fun_7-2.xml
+REQ-0070,It shall be possible to use multiple traction units without isolating the ETCS trainborne equipment on traction unit(s) with an in-operative cab.,Vague,public,iot,pub_pure_ertms_multi,PURE:2007-ertms.xml
+REQ-0071,The system shall have a professional appearance,Subjective,public,real_estate,pub_promise_p2_prof,PROMISE_NFR:row_30
+REQ-0072,The system shall be intuitive and self explanatory.,Subjective,public,real_estate,pub_promise_p2_intuit,PROMISE_NFR:row_33
+REQ-0073,The product shall be easy for a realtor to learn.,Subjective,public,real_estate,pub_promise_p2_easy,PROMISE_NFR:row_34
+REQ-0074,The product shall use symbols and words that are naturally understandable by the realtor community.,Subjective,public,real_estate,pub_promise_natural,PROMISE_NFR:row_35
+REQ-0075,The system shall be easy to use by the Program Administrators/Nursing Staff Members.,Subjective,public,healthcare,pub_promise_p3_easy,PROMISE_NFR:row_68
+REQ-0076,"If automatic network selection is implemented, the driver shall be capable of deactivating and/or re-activating this function using simple MMI actions. (M)",Subjective,public,iot,pub_pure_eirene_simple_act,PURE:2006 - eirene sys 15.xml
+REQ-0077,The system shall use symbols and words that are naturally understandable by the user community.,Subjective,public,healthcare,pub_promise_natural,PROMISE_NFR:row_74
+REQ-0078,The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.,Subjective,public,banking,pub_promise_p4_easy,PROMISE_NFR:row_149
+REQ-0079,The appearance of the product shall appear professional,Subjective,public,automotive,pub_promise_p5_prof,PROMISE_NFR:row_209
+REQ-0080,The product shall be easy to use by Adjusters and Collision Estimators. 95% of Adjusters and Collision Estimators shall find the product easy to use.,Subjective,public,automotive,pub_promise_p5_easy,PROMISE_NFR:row_210
+REQ-0081,The product shall have a conservative and professional appearance.,Subjective,public,enterprise_it,pub_promise_p6_prof,PROMISE_NFR:row_281
+REQ-0082,The product shall use a standard navigation menu familiar to most web users.,Subjective,public,enterprise_it,pub_promise_p6_familiar,PROMISE_NFR:row_288
+REQ-0083,The product shall allow for intuitive searching of available conference rooms.,Subjective,public,enterprise_it,pub_promise_p6_intuit,PROMISE_NFR:row_289
+REQ-0084,The product shall have an intuitive user interface.,Subjective,public,enterprise_it,pub_promise_p6_intuit_ui,PROMISE_NFR:row_347
+REQ-0085,The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,Subjective,public,enterprise_it,pub_promise_p7_intuit,PROMISE_NFR:row_369
+REQ-0086,The website shall be attractive to all audiences. The website shall appear to be fun and the colors should be bright and vibrant.,Subjective,public,e-commerce,pub_promise_p8_attract,PROMISE_NFR:row_383
+REQ-0087,The website design should be modern clean and concise.,Subjective,public,e-commerce,pub_promise_p8_modern,PROMISE_NFR:row_385
+REQ-0088,An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.,Subjective,public,e-commerce,pub_promise_p8_comfort,PROMISE_NFR:row_389
+REQ-0089,The product shall use symbols and words that are naturally understandable by users familiar with websites,Subjective,public,e-commerce,pub_promise_p8_natural,PROMISE_NFR:row_393
+REQ-0090,The website shall not be offensive to religious or ethnic groups.,Subjective,public,e-commerce,pub_promise_p8_offens,PROMISE_NFR:row_439
+REQ-0091,The website should appeal to all Africans not only Nigerians.,Subjective,public,e-commerce,pub_promise_p8_appeal,PROMISE_NFR:row_440
+REQ-0092,The interface shall have a simple look. In the interface and usability survey 90% of beta testers must report that the interface is adequately simple.,Subjective,public,telecom,pub_promise_p11_survey,PROMISE_NFR:row_551
+REQ-0093,The interface shall be appealing to callers and supervisors. In the interface and usability survey 80% of beta testers must report that the interface is appealing.,Subjective,public,telecom,pub_promise_p11_survey,PROMISE_NFR:row_552
+REQ-0094,The product shall provide Monitoring Services.The product shall be easy for System Administrators and DBAs to use after two weeks of usage.,Subjective,public,enterprise_it,pub_promise_p12_easy,PROMISE_NFR:row_555
+REQ-0095,The System must provide End User and Administrator functions which are easy to use and intuitive throughout.,Subjective,public,enterprise_it,pub_pure_cctns_easy_intuit,PURE:0000 - cctns.xml
+REQ-0096,The user interfaces should be designed to make them user-intuitive.,Subjective,public,enterprise_it,pub_pure_cctns_user_intuit,PURE:0000 - cctns.xml
+REQ-0097,The system shall employ easy to locate buttons,Subjective,public,e-commerce,pub_pure_gamma_easy_btn,PURE:0000 - gamma j.xml
+REQ-0098,The system shall prompt customer with friend easy to read error messages.,Subjective,public,e-commerce,pub_pure_gamma_easy_err,PURE:0000 - gamma j.xml
+REQ-0099,The system shall be easily updatable for fixes and patches.,Subjective,public,e-commerce,pub_pure_gamma_easy_upd,PURE:0000 - gamma j.xml
+REQ-0100,The system shall be easy to upgrade.,Subjective,public,e-commerce,pub_pure_gamma_easy_upg,PURE:0000 - gamma j.xml
+REQ-0101,The system shall be easy to migrate or backed up via another usb drive.,Subjective,public,e-commerce,pub_pure_gamma_easy_mig,PURE:0000 - gamma j.xml
+REQ-0102,5.2.3.43 The actions required from the driver will be as simple as possible. (I) Invoke tests,Subjective,public,iot,pub_pure_eirene_simple,PURE:2007-eirene_fun_7-2.xml
+REQ-0103,"6.3.2 The General purpose radio should be small, compact and easy to carry. (I)",Subjective,public,iot,pub_pure_eirene_carry,PURE:2007-eirene_fun_7-2.xml
+REQ-0104,System features are organized by use cases and functional hierarchy so that the main functions of the system will be understandable.,Subjective,public,enterprise_it,pub_pure_keepass_underst,PURE:2008 - keepass.xml
+REQ-0105,This feature is used to keep data organized in categories for easier access.,Subjective,public,enterprise_it,pub_pure_keepass_easier,PURE:2008 - keepass.xml
+REQ-0106,The system shall allow modification of the display.,Incomplete,public,enterprise_it,pub_promise_p1_mod,PROMISE_NFR:row_20
+REQ-0107,The Disputes application shall ensure that only users with the appropriate access level are allowed to initiate dispute requests.,Incomplete,public,banking,pub_promise_p4_approp_lvl,PROMISE_NFR:row_161
+REQ-0108,The product shall run on the existing hardware for all environments.,Incomplete,public,automotive,pub_promise_p5_existing_hw,PROMISE_NFR:row_205
+REQ-0109,The maintenance of the product will fall within the established corporate maintenance windows.,Incomplete,public,automotive,pub_promise_p5_maint,PROMISE_NFR:row_226
+REQ-0110,Product installations and upgrades shall be handled by the middleware technology team within established launch time frames.,Incomplete,public,automotive,pub_promise_p5_launch,PROMISE_NFR:row_228
+REQ-0111,The product must be able to interface with various email servers. The product shall be able to send email.,Incomplete,public,enterprise_it,pub_promise_p6_various_mail,PROMISE_NFR:row_300
+REQ-0112,The System shall allow on demand generation of all Inventory Quantity Adjustment documents since certain point of time.,Incomplete,public,enterprise_it,pub_promise_p7_certain_time,PROMISE_NFR:row_358
+REQ-0113,The website shall continue to operate if the streaming server goes down.,Incomplete,public,e-commerce,pub_promise_p8_failover,PROMISE_NFR:row_403
+REQ-0114,The website shall continue to operate if the payment gateway goes down.,Incomplete,public,e-commerce,pub_promise_p8_failover,PROMISE_NFR:row_404
+REQ-0115,IzognMovies shall meet the licensing requirements set forth by the appropriate organizations in order to stream African movies.,Incomplete,public,e-commerce,pub_promise_p8_approp_org,PROMISE_NFR:row_442
+REQ-0116,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,Incomplete,public,e-commerce,pub_promise_p8_various_param,PROMISE_NFR:row_459
+REQ-0117,If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.,Incomplete,public,education,pub_promise_p9_high_range,PROMISE_NFR:row_474
+REQ-0118,If the leads score falls within the high average score then it will be process by the ARA functionality.,Incomplete,public,education,pub_promise_p9_high_avg,PROMISE_NFR:row_477
+REQ-0119,The WCS system shall use appropriate nomenclature and terminology as defined by the Corporate Community Grants organization. All interfaces and reports will undergo usability tests by CCR users.,Incomplete,public,enterprise_it,pub_promise_p13_approp_nom,PROMISE_NFR:row_584
+REQ-0120,The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.,Incomplete,public,enterprise_it,pub_promise_p13_other_db,PROMISE_NFR:row_586
+REQ-0121,"The System must maintain the audit trail for as long as required, which will be at least for the life of the case to which it refers.",Incomplete,public,enterprise_it,pub_pure_cctns_as_long,PURE:0000 - cctns.xml
+REQ-0122,The System should be able to provide reports for actions on cases organised by workstation and (where technically appropriate) by network address.,Incomplete,public,enterprise_it,pub_pure_cctns_where_approp,PURE:0000 - cctns.xml
+REQ-0123,A supportability plan will be part of the Gemini Control System. The goals and issues to be addressed by this plan and the elements of the plan are detailed below. The plan is TBD.,Incomplete,public,iot,pub_pure_gemini_tbd_plan,PURE:1995 - gemini.xml
+REQ-0124,The internal (within the IOC) implementation of this database is to be based on EPICS. The implementation within the host workstation is TBD.,Incomplete,public,iot,pub_pure_gemini_tbd_db,PURE:1995 - gemini.xml
+REQ-0125,"For each event that is generated, the THEMAS system shall identify each event and generate the appropriate event data.",Incomplete,public,iot,pub_pure_themas_approp_evt,PURE:1998 - themas.xml
+REQ-0126,"The TCS shall have the functionality to develop an estimate of the error in computed target coordinates, and associate the error estimate with the appropriate target. [SSS208]",Incomplete,public,iot,pub_pure_tcs_approp_tgt,PURE:1999 - tcs.xml
+REQ-0127,TCS shall be capable of executing AV maintenance software and displaying appropriate status results. [SSS245],Incomplete,public,iot,pub_pure_tcs_approp_stat,PURE:1999 - tcs.xml
+REQ-0128,"Systems supporting OM must have the capability to capture data about any conveyance involved in an OM investigation, including: type of conveyance, route taken (e.g., flight number), etc.",Incomplete,public,healthcare,pub_pure_phin_etc_conv,PURE:2005 - phin.xml
+REQ-0129,"Systems supporting OM should support multiple file formats for import and export, such as databases, spreadsheets, messages, and text files, among others",Incomplete,public,healthcare,pub_pure_phin_among_others,PURE:2005 - phin.xml
+REQ-0130,Call setup times as defined in the EIRENE FRS shall be achieved with authentication and ciphering procedures enabled. (M) Note: Authentication may be delayed if necessary to achieve the required call setup times.,Incomplete,public,iot,pub_pure_eirene_if_nec,PURE:2006 - eirene sys 15.xml
+REQ-0131,Each railway should define a suitable time-out interval to be applied as part of the deregistration procedure for on-train functional numbers. (O),Incomplete,public,iot,pub_pure_eirene_timeout,PURE:2006 - eirene sys 15.xml
+REQ-0132,"5.2.2.35 If any part of the call fails, an audible and visual indication shall be provided in the appropriate cab. (M)",Incomplete,public,iot,pub_pure_eirene_approp_cab,PURE:2007-eirene_fun_7-2.xml
+REQ-0133,"7.4.3.1 Four buttons should be provided for designated stored numbers. (This facility is required for calls to local controllers, etc.) (O)",Incomplete,public,iot,pub_pure_eirene_etc_btn,PURE:2007-eirene_fun_7-2.xml
+REQ-0134,"Transitions which occur while the train is stationary, shall be initiated automatically or manually as appropriate.",Incomplete,public,iot,pub_pure_ertms_as_approp,PURE:2007-ertms.xml
+REQ-0135,"In case the transition has to be acknowledged and the driver fails to acknowledge as required, the ETCS shall initiate a brake application",Incomplete,public,iot,pub_pure_ertms_as_req,PURE:2007-ertms.xml
+REQ-0136,The system shall display the xxx tab as the default tab.,Incomplete,public,enterprise_it,pub_pure_blit_xxx_tab,PURE:2010-blitdraft.xml
+REQ-0137,The system shall direct the user to the xxx Page if the user chooses to click the close button without entering any data.,Incomplete,public,enterprise_it,pub_pure_blit_xxx_page,PURE:2010-blitdraft.xml
+REQ-0138,The Project Team must perform applicable and appropriate testing against new functionality prior to releasing that functionality/build to the production environment.,Incomplete,public,enterprise_it,pub_pure_blit_approp_test,PURE:2010-blitdraft.xml
+REQ-0139,The Development Team shall utilize established open source frameworks instead of proprietary custom components wherever appropriate.,Incomplete,public,enterprise_it,pub_pure_blit_wherever,PURE:2010-blitdraft.xml
+REQ-0140,The system shall display an error message if the new user is found in the [system name] system.,Incomplete,public,enterprise_it,pub_pure_blit_sysname,PURE:2010-blitdraft.xml
+REQ-0141,"After receiving a wire transfer instruction over ISO 20022, the settlement engine shall verify IBAN check digits and return an ACK or NACK within 2 seconds.",Clear,synthetic,banking,syn_pat_clr_wire_ack,authored_synthetic
+REQ-0142,"When an ATM withdrawal exceeds the cardholder's daily limit of $1,000, the authorization switch must decline the transaction with ISO 8583 response code 61.",Clear,synthetic,banking,syn_pat_clr_atm_limit,authored_synthetic
+REQ-0143,Every card-present EMV transaction shall be cryptographically signed using 2048-bit RSA keys stored inside a FIPS 140-3 Level 3 HSM.,Clear,synthetic,banking,syn_pat_clr_hsm_crypto,authored_synthetic
+REQ-0144,"As a fraud analyst, I need the AML rule engine to flag any single cash deposit of $10,000 or more within 500 milliseconds of ledger posting.",Clear,synthetic,banking,syn_pat_clr_aml_flag,authored_synthetic
+REQ-0145,No customer account shall be permitted to transfer funds if KYC verification status is marked 'Expired' or 'Pending'.,Clear,synthetic,banking,syn_pat_clr_kyc_block,authored_synthetic
+REQ-0146,Monthly checking statements must be generated as PDF/A-1b files by 06:00 UTC on the first calendar day of each month.,Clear,synthetic,banking,syn_pat_clr_stmt_sched,authored_synthetic
+REQ-0147,"Once three consecutive incorrect OTP codes are entered during 3-D Secure challenge, the session shall terminate and lock card-not-present payments for 30 minutes.",Clear,synthetic,banking,syn_pat_clr_otp_lock,authored_synthetic
+REQ-0148,"The core ledger API shall sustain 1,500 write transactions per second with a 99th-percentile commit latency under 120 milliseconds.",Clear,synthetic,banking,syn_pat_clr_ledger_perf,authored_synthetic
+REQ-0149,All inter-bank ACH batch files must conform to NACHA 2024 fixed-width 94-character record formatting before transmission.,Clear,synthetic,banking,syn_pat_clr_nacha_fmt,authored_synthetic
+REQ-0150,Interest accrual calculations for savings accounts shall run daily at 23:55 EST using an Actual/365 day-count convention rounded half-up to 4 decimal places.,Clear,synthetic,banking,syn_pat_clr_interest_calc,authored_synthetic
+REQ-0151,"If a mobile check deposit image exhibits resolution below 200 DPI, the capture SDK shall reject the frame and display error code CHK-204.",Clear,synthetic,banking,syn_pat_clr_chk_dpi,authored_synthetic
+REQ-0152,Loan origination records and attached income documents shall be retained in immutable WORM storage for 7 years following loan closure.,Clear,synthetic,banking,syn_pat_clr_worm_ret,authored_synthetic
+REQ-0153,"Currency conversion quotes returned by the FX endpoint must include bid, ask, and mid-market rates accurate to 5 decimal places and stamped with an ISO 8601 UTC timestamp.",Clear,synthetic,banking,syn_pat_clr_fx_quote,authored_synthetic
+REQ-0154,The mobile banking app shall enforce TLS 1.3 with certificate pinning on every API call to api.bankcore.internal.,Clear,synthetic,banking,syn_pat_clr_tls_pin,authored_synthetic
+REQ-0155,"When a SEPA Instant Credit Transfer cannot settle within 10 seconds, the clearing gateway must reverse the debit and notify the originating bank within 1 second.",Clear,synthetic,banking,syn_pat_clr_sepa_rev,authored_synthetic
+REQ-0156,Account balance snapshots exported for regulatory reporting shall reconcile to zero discrepancy against general ledger totals before 07:00 UTC daily.,Clear,synthetic,banking,syn_pat_clr_gl_recon,authored_synthetic
+REQ-0157,Credit card PAN values shall never appear in application debug logs; only the final 4 digits may be printed in masked form.,Clear,synthetic,banking,syn_pat_clr_pan_mask,authored_synthetic
+REQ-0158,"During scheduled Sunday maintenance from 02:00 to 03:00 UTC, read-only balance inquiries must remain available with 99.9% uptime.",Clear,synthetic,banking,syn_pat_clr_maint_ro,authored_synthetic
+REQ-0159,The mortgage underwriting workflow shall compute debt-to-income ratio by dividing total monthly debt obligations by verified gross monthly income rounded to 2 decimal places.,Clear,synthetic,banking,syn_pat_clr_dti_math,authored_synthetic
+REQ-0160,"As a compliance officer, I must be able to export suspicious activity logs filtered by date range and branch ID as RFC 4180 CSV within 5 seconds for up to 50,000 rows.",Clear,synthetic,banking,syn_pat_clr_sar_csv,authored_synthetic
+REQ-0161,Overdraft fee waivers initiated by branch tellers exceeding $75 require secondary supervisor approval using a hardware FIDO2 token.,Clear,synthetic,banking,syn_pat_clr_fee_dual,authored_synthetic
+REQ-0162,Scheduled recurring bill payments falling on a federal holiday shall execute on the immediately preceding business day at 08:00 local bank time.,Clear,synthetic,banking,syn_pat_clr_bill_holiday,authored_synthetic
+REQ-0163,Each SWIFT MT103 message ingested by the treasury router must pass XSD schema validation before entering the sanctions screening queue.,Clear,synthetic,banking,syn_pat_clr_swift_xsd,authored_synthetic
+REQ-0164,"Card activation via IVR requires matching the 16-digit card number, 4-digit birth year, and the registered 10-digit mobile number.",Clear,synthetic,banking,syn_pat_clr_ivr_act,authored_synthetic
+REQ-0165,"Treasury sweep transfers between linked sweep accounts shall execute whenever the operating balance exceeds $250,000 at 17:00 EST.",Clear,synthetic,banking,syn_pat_clr_treasury_sweep,authored_synthetic
+REQ-0166,The retail banking web portal shall comply with WCAG 2.1 Level AA contrast ratios of at least 4.5:1 for all body text.,Clear,synthetic,banking,syn_pat_clr_wcag,authored_synthetic
+REQ-0167,Stop-payment orders placed on uncashed checks must remain active in the clearing filter for 180 calendar days from submission.,Clear,synthetic,banking,syn_pat_clr_stop_chk,authored_synthetic
+REQ-0168,"Upon receiving a PSD2 OAuth2 revocation callback, the open-banking gateway shall invalidate all active refresh tokens within 5 seconds.",Clear,synthetic,banking,syn_pat_clr_psd2_revoke,authored_synthetic
+REQ-0169,Real-time card alerts shall dispatch an SMS or push notification for every approved transaction over $50 within 3 seconds of authorization.,Clear,synthetic,banking,syn_pat_clr_tx_alert,authored_synthetic
+REQ-0170,"Failed login lockouts on corporate treasury portals must write an audit event containing user ID, source IPv4/IPv6 address, and UTC timestamp to syslog.",Clear,synthetic,banking,syn_pat_clr_audit_log,authored_synthetic
+REQ-0171,Biometric unlock on iOS and Android banking clients shall fall back to the 6-digit app PIN after 3 unrecognized FaceID or fingerprint attempts.,Clear,synthetic,banking,syn_pat_clr_bio_fb,authored_synthetic
+REQ-0172,Chargeback evidence packets uploaded by merchants shall accept PDF and PNG files up to 15 MB per dispute case.,Clear,synthetic,banking,syn_pat_clr_cb_upload,authored_synthetic
+REQ-0173,Dormant accounts with zero customer-initiated activity for 36 consecutive months must transition to 'Dormant' status and require branch re-verification before debit.,Clear,synthetic,banking,syn_pat_clr_dormant,authored_synthetic
+REQ-0174,The EHR system shall exchange patient demographics and allergy lists using HL7 FHIR R4 JSON resources validated against US Core profiles.,Clear,synthetic,healthcare,syn_pat_clr_fhir,authored_synthetic
+REQ-0175,"When a prescribed opioid dose exceeds 90 morphine milligram equivalents per day, the CPOE screen must display a mandatory hard-stop clinical alert.",Clear,synthetic,healthcare,syn_pat_clr_opioid_alert,authored_synthetic
+REQ-0176,Every clinician session on shared ward workstations must automatically lock after 180 seconds of keyboard and pointer inactivity.,Clear,synthetic,healthcare,syn_pat_clr_idle_lock,authored_synthetic
+REQ-0177,Lab results flagged with critical potassium values below 2.5 mmol/L or above 6.5 mmol/L shall trigger an automated pager alert to the attending physician within 60 seconds.,Clear,synthetic,healthcare,syn_pat_clr_crit_lab,authored_synthetic
+REQ-0178,Radiology PACS storage must retain uncompressed mammography studies in lossless JPEG 2000 format for at least 10 years for adult patients.,Clear,synthetic,healthcare,syn_pat_clr_pacs_ret,authored_synthetic
+REQ-0179,No outpatient appointment may be booked into a provider slot that overlaps an existing confirmed visit or blocked surgical block on the calendar.,Clear,synthetic,healthcare,syn_pat_clr_sched_overlap,authored_synthetic
+REQ-0180,"As a triage nurse, I need vital-sign imports from bedside monitors to populate patient flowsheets within 5 seconds of measurement capture.",Clear,synthetic,healthcare,syn_pat_clr_vitals_sync,authored_synthetic
+REQ-0181,"Patient portal password resets must enforce a minimum length of 14 characters, prohibit the last 10 passwords, and send confirmation via verified SMS or email.",Clear,synthetic,healthcare,syn_pat_clr_pwd_policy,authored_synthetic
+REQ-0182,Electronic prescriptions for Schedule II controlled substances shall require two-factor EPCS signing conforming to DEA 21 CFR Part 1311.,Clear,synthetic,healthcare,syn_pat_clr_epcs,authored_synthetic
+REQ-0183,"If a patient lacks a documented weight measured within the past 30 days, pediatric weight-based dosing calculators must block submission until weight is entered.",Clear,synthetic,healthcare,syn_pat_clr_peds_wt,authored_synthetic
+REQ-0184,Medical billing exports shall map every procedure to valid CPT-4 codes and at least one ICD-10-CM diagnosis code prior to EDI 837P generation.,Clear,synthetic,healthcare,syn_pat_clr_edi_coding,authored_synthetic
+REQ-0185,"Audit logs recording reads and edits of Protected Health Information must capture user role, patient MRN, action type, and UTC timestamp in append-only storage for 6 years.",Clear,synthetic,healthcare,syn_pat_clr_hipaa_audit,authored_synthetic
+REQ-0186,Barcode medication administration scanners must verify both the patient wristband MRN and medication NDC barcode before recording a dose as administered.,Clear,synthetic,healthcare,syn_pat_clr_bcma,authored_synthetic
+REQ-0187,Telehealth video consultations shall maintain adaptive H.264 streams at a minimum of 720p and 24 frames per second whenever available bandwidth exceeds 1.5 Mbps.,Clear,synthetic,healthcare,syn_pat_clr_tele_video,authored_synthetic
+REQ-0188,"When a blood bank unit approaches within 48 hours of expiration, the inventory tracker shall list it under 'Expiring Soon' and send a daily 07:00 email to lab supervisors.",Clear,synthetic,healthcare,syn_pat_clr_blood_exp,authored_synthetic
+REQ-0189,Discharge summaries must be routed to the patient's primary care physician via Direct Secure Messaging within 24 hours of inpatient discharge sign-off.,Clear,synthetic,healthcare,syn_pat_clr_disch_dsm,authored_synthetic
+REQ-0190,Immunization registry submissions shall transmit VXU messages using HL7 v2.5.1 encoding within 15 minutes of vaccine administration.,Clear,synthetic,healthcare,syn_pat_clr_hl7_vxu,authored_synthetic
+REQ-0191,The clinical trial randomization module shall assign subjects using stratified permuted blocks of size 4 and log the allocation seed with SHA-256 checksums.,Clear,synthetic,healthcare,syn_pat_clr_trial_rand,authored_synthetic
+REQ-0192,Patient intake kiosks shall wipe all cached browser form memory immediately upon clicking 'Submit' or after 90 seconds of inactivity.,Clear,synthetic,healthcare,syn_pat_clr_kiosk_wipe,authored_synthetic
+REQ-0193,Allergy cross-sensitivity checks must evaluate active drug-class mappings against SNOMED CT and RxNorm tables within 300 milliseconds of order selection.,Clear,synthetic,healthcare,syn_pat_clr_allergy_chk,authored_synthetic
+REQ-0194,"Surgical instrument sterilization cycles must log autoclave temperature in degrees Celsius, chamber pressure in kPa, and duration in minutes for each tray ID.",Clear,synthetic,healthcare,syn_pat_clr_steril_log,authored_synthetic
+REQ-0195,Patients requesting electronic copies of medical records through the portal shall receive downloadable CCDA XML and PDF bundles within 3 business days.,Clear,synthetic,healthcare,syn_pat_clr_ccda_export,authored_synthetic
+REQ-0196,Emergency department wait-board displays in public waiting areas must omit patient names and show only anonymized tracking codes and triage levels 1 through 5.,Clear,synthetic,healthcare,syn_pat_clr_ed_privacy,authored_synthetic
+REQ-0197,"When an insulin pump telemetry packet reports battery voltage below 1.15 V, the remote monitoring server shall raise a Priority-2 care-team ticket within 2 minutes.",Clear,synthetic,healthcare,syn_pat_clr_pump_batt,authored_synthetic
+REQ-0198,Insurance eligibility checks via X12 270/271 transactions must execute automatically 48 hours before scheduled outpatient procedures.,Clear,synthetic,healthcare,syn_pat_clr_x12_elig,authored_synthetic
+REQ-0199,Specimen labels printed at phlebotomy stations shall encode the 12-digit accession number in Code 128 barcode format alongside patient full name and DOB.,Clear,synthetic,healthcare,syn_pat_clr_spec_lbl,authored_synthetic
+REQ-0200,Pathology report addenda signed after initial verification shall preserve the original version intact and increment the revision counter from v1 to v2.,Clear,synthetic,healthcare,syn_pat_clr_path_ver,authored_synthetic
+REQ-0201,Hospital bed-management dashboards must refresh room occupancy states via WebSocket push within 3 seconds of housekeeping status updates.,Clear,synthetic,healthcare,syn_pat_clr_bed_ws,authored_synthetic
+REQ-0202,"Consent forms captured on signature pads shall embed signer timestamp, IP address, and a 300 DPI PNG signature image inside a locked PDF.",Clear,synthetic,healthcare,syn_pat_clr_consent_pdf,authored_synthetic
+REQ-0203,"During inpatient transfer between ICU and step-down units, medication reconciliation must be co-signed by both the receiving physician and nurse before active orders resume.",Clear,synthetic,healthcare,syn_pat_clr_med_rec,authored_synthetic
+REQ-0204,Vaccine refrigerator sensors reporting temperatures outside 2 C to 8 C for 10 consecutive minutes shall activate both audible alarms and SMS alerts to pharmacy staff.,Clear,synthetic,healthcare,syn_pat_clr_cold_chain,authored_synthetic
+REQ-0205,The clinical API gateway shall throttle external third-party SMART-on-FHIR apps to 120 requests per minute per client_id.,Clear,synthetic,healthcare,syn_pat_clr_rate_limit,authored_synthetic
+REQ-0206,Genomic VCF uploads larger than 2 GB must support resumable multipart S3 uploads with per-part MD5 verification.,Clear,synthetic,healthcare,syn_pat_clr_vcf_upload,authored_synthetic
+REQ-0207,"Upon clicking 'Place Order', the checkout service must reserve SKU inventory in Redis with a 10-minute TTL before invoking the payment processor.",Clear,synthetic,e-commerce,syn_pat_clr_inv_hold,authored_synthetic
+REQ-0208,Promo codes marked single-use shall reject redemption once the customer's account_id has one completed order referencing that code.,Clear,synthetic,e-commerce,syn_pat_clr_promo_once,authored_synthetic
+REQ-0209,Product catalog search queries must return the first 24 matching items ranked by relevance within 250 milliseconds at p95 under 500 QPS.,Clear,synthetic,e-commerce,syn_pat_clr_search_p95,authored_synthetic
+REQ-0210,"When a buyer cancels an order prior to warehouse status 'Packed', the payment module shall issue an automatic full refund to the original payment method within 15 minutes.",Clear,synthetic,e-commerce,syn_pat_clr_auto_refund,authored_synthetic
+REQ-0211,Product image uploads by marketplace sellers must be JPEG or WebP files with minimum dimensions of 800x800 pixels and maximum file size of 5 MB.,Clear,synthetic,e-commerce,syn_pat_clr_img_spec,authored_synthetic
+REQ-0212,"Sales tax calculation at checkout shall query the tax engine by shipping postal code, state, and product taxability category with rounding to 2 decimal places.",Clear,synthetic,e-commerce,syn_pat_clr_tax_calc,authored_synthetic
+REQ-0213,"As a shopper, I want out-of-stock variants to display a disabled 'Out of Stock' button and allow email restock subscription using a validated RFC 5322 address.",Clear,synthetic,e-commerce,syn_pat_clr_oos_btn,authored_synthetic
+REQ-0214,Shopping cart contents for unauthenticated guests must persist in browser storage for 14 days and merge with the server cart upon login.,Clear,synthetic,e-commerce,syn_pat_clr_cart_merge,authored_synthetic
+REQ-0215,No seller payout shall be released until 72 hours after carrier webhook confirmation of 'Delivered' status.,Clear,synthetic,e-commerce,syn_pat_clr_payout_hold,authored_synthetic
+REQ-0216,"Order confirmation emails containing itemized SKU prices, shipping address, and tracking URL must be queued within 10 seconds of payment capture.",Clear,synthetic,e-commerce,syn_pat_clr_conf_email,authored_synthetic
+REQ-0217,"Product review submissions shall permit ratings strictly from 1 to 5 stars and restrict text length between 10 and 2,000 UTF-8 characters.",Clear,synthetic,e-commerce,syn_pat_clr_review_bounds,authored_synthetic
+REQ-0218,"Dynamic shipping rate calculation must fetch live carrier quotes from UPS and FedEx APIs with a 1,500 ms timeout, falling back to flat $7.99 ground rate if both time out.",Clear,synthetic,e-commerce,syn_pat_clr_ship_fb,authored_synthetic
+REQ-0219,Flash sale inventory counters must decrement atomically so overselling occurs in 0% of concurrent checkout requests.,Clear,synthetic,e-commerce,syn_pat_clr_flash_atom,authored_synthetic
+REQ-0220,"Guest checkout must capture email address, shipping street, city, postal code, and phone number before enabling the 'Continue to Payment' button.",Clear,synthetic,e-commerce,syn_pat_clr_guest_req,authored_synthetic
+REQ-0221,Return merchandise authorization labels expire 30 calendar days after issuance and automatically transition unused RMA records to 'Expired'.,Clear,synthetic,e-commerce,syn_pat_clr_rma_exp,authored_synthetic
+REQ-0222,"Currency display switching between USD, EUR, and GBP shall update all catalog prices using ECB daily reference rates refreshed at 16:00 CET.",Clear,synthetic,e-commerce,syn_pat_clr_fx_disp,authored_synthetic
+REQ-0223,The storefront must achieve a Lighthouse accessibility score of at least 90 and serve product thumbnails in responsive srcset sizes.,Clear,synthetic,e-commerce,syn_pat_clr_a11y_score,authored_synthetic
+REQ-0224,Gift card balances may be split across multiple orders and must deduct down to $0.00 before charging the secondary credit card for any remainder.,Clear,synthetic,e-commerce,syn_pat_clr_gift_split,authored_synthetic
+REQ-0225,Warehouse pick-lists generated for batch fulfillment shall sort items by aisle and bin location ascending and export as 4x6 inch ZPL thermal labels.,Clear,synthetic,e-commerce,syn_pat_clr_zpl_pick,authored_synthetic
+REQ-0226,"If a charge fails AVS postal-code verification, the gateway must decline authorization and display message 'Billing postal code does not match card issuer records.'",Clear,synthetic,e-commerce,syn_pat_clr_avs_msg,authored_synthetic
+REQ-0227,"Wishlist items shared via public URL shall expose item titles, images, and prices while concealing the owner's email and shipping street address.",Clear,synthetic,e-commerce,syn_pat_clr_wish_priv,authored_synthetic
+REQ-0228,"Subscription renewal charges must retry failed cards at 24 hours, 72 hours, and 7 days before suspending membership status.",Clear,synthetic,e-commerce,syn_pat_clr_sub_retry,authored_synthetic
+REQ-0229,"Seller CSV bulk catalog imports containing more than 10,000 SKUs shall process asynchronously and email a row-level error report within 5 minutes.",Clear,synthetic,e-commerce,syn_pat_clr_csv_imp,authored_synthetic
+REQ-0230,Free shipping thresholds apply strictly when order subtotal after discounts and before tax equals or exceeds $50.00.,Clear,synthetic,e-commerce,syn_pat_clr_free_ship,authored_synthetic
+REQ-0231,Price-drop alerts shall trigger once when a watchlisted SKU decreases by at least 5% compared to the price at subscription time.,Clear,synthetic,e-commerce,syn_pat_clr_price_drop,authored_synthetic
+REQ-0232,All webhook callbacks from Stripe and PayPal must pass HMAC-SHA256 signature verification before modifying order payment status.,Clear,synthetic,e-commerce,syn_pat_clr_hmac_wh,authored_synthetic
+REQ-0233,Customers requesting GDPR account erasure must have personal identifiers anonymized within 30 calendar days while retaining financial invoice totals for 7 years.,Clear,synthetic,e-commerce,syn_pat_clr_gdpr_del,authored_synthetic
+REQ-0234,B2B wholesale tier pricing shall apply a 12% discount for quantities of 50 to 199 units and a 20% discount for 200 or more units of the same SKU.,Clear,synthetic,e-commerce,syn_pat_clr_tier_disc,authored_synthetic
+REQ-0235,Live chat widget transcripts between buyers and support agents must be archived under the associated order ID for 24 months.,Clear,synthetic,e-commerce,syn_pat_clr_chat_arch,authored_synthetic
+REQ-0236,Abandoned cart reminder emails shall send once 4 hours after last cart modification only if the customer opted into marketing emails.,Clear,synthetic,e-commerce,syn_pat_clr_aband_cart,authored_synthetic
+REQ-0237,"Each invoice PDF must display seller tax registration number, invoice serial number, line-item VAT rate, and net/gross totals.",Clear,synthetic,e-commerce,syn_pat_clr_inv_fields,authored_synthetic
+REQ-0238,Product autocomplete suggestions shall display up to 8 matching titles after the user types at least 2 characters.,Clear,synthetic,e-commerce,syn_pat_clr_autocmp,authored_synthetic
+REQ-0239,Marketplace fraud scoring must hold orders scoring above 85 out of 100 in 'Manual Review' queue instead of auto-capturing funds.,Clear,synthetic,e-commerce,syn_pat_clr_fraud_hold,authored_synthetic
+REQ-0240,"The LMS shall allow instructors to export student gradebooks as UTF-8 CSV or XLSX files containing student ID, section, and numeric scores within 10 seconds.",Clear,synthetic,education,syn_pat_clr_grade_exp,authored_synthetic
+REQ-0241,"When a student submits a programming assignment before the UTC deadline, the autograder must return unit-test pass counts and stdout feedback within 45 seconds.",Clear,synthetic,education,syn_pat_clr_autograder,authored_synthetic
+REQ-0242,Late assignment submissions shall incur a 10% score deduction per 24-hour period past the due date and be rejected automatically after 72 hours.,Clear,synthetic,education,syn_pat_clr_late_pen,authored_synthetic
+REQ-0243,Online timed quizzes must autosave student answers to the server every 15 seconds and submit automatically when the countdown reaches 00:00.,Clear,synthetic,education,syn_pat_clr_quiz_save,authored_synthetic
+REQ-0244,"As an academic advisor, I must be able to view prerequisite completion flags for every enrolled undergraduate before approving course registration.",Clear,synthetic,education,syn_pat_clr_prereq_chk,authored_synthetic
+REQ-0245,No student may enroll in a lab section whose capacity limit of 30 seats has already been reached unless an administrator enters an explicit override.,Clear,synthetic,education,syn_pat_clr_cap_block,authored_synthetic
+REQ-0246,Plagiarism similarity checks on PDF and DOCX essay uploads shall generate percentage overlap reports against institutional repositories within 3 minutes.,Clear,synthetic,education,syn_pat_clr_plag_rep,authored_synthetic
+REQ-0247,"Course lecture videos uploaded in MP4 format must be transcoded into HLS streams with 360p, 720p, and 1080p bitrates plus WebVTT closed captions.",Clear,synthetic,education,syn_pat_clr_hls_cap,authored_synthetic
+REQ-0248,Attendance QR codes displayed at the start of lectures shall rotate every 20 seconds and accept check-ins only from authenticated enrolled students.,Clear,synthetic,education,syn_pat_clr_qr_attend,authored_synthetic
+REQ-0249,Students granted 1.5x disability accommodation time must automatically receive 90 minutes on any 60-minute departmental exam.,Clear,synthetic,education,syn_pat_clr_accom_time,authored_synthetic
+REQ-0250,Course rosters must synchronize nightly at 01:00 local campus time with the Registrar Banner database via SFTP.,Clear,synthetic,education,syn_pat_clr_banner_sync,authored_synthetic
+REQ-0251,GPA calculation shall weight course grade points by credit hours and truncate or round to 2 decimal places according to the 4.0 institutional scale.,Clear,synthetic,education,syn_pat_clr_gpa_math,authored_synthetic
+REQ-0252,Discussion forum posts flagged for academic integrity review must be hidden from student view within 500 milliseconds while preserving full revision history for faculty.,Clear,synthetic,education,syn_pat_clr_forum_mod,authored_synthetic
+REQ-0253,"Proctoring browser lockouts during online exams must disable clipboard paste, screen capture APIs, and secondary browser tabs while logging focus-loss timestamps.",Clear,synthetic,education,syn_pat_clr_proctor_lock,authored_synthetic
+REQ-0254,The LMS shall support LTI 1.3 Advantage tool launches with OAuth 2.0 JWT verification against external virtual lab providers.,Clear,synthetic,education,syn_pat_clr_lti_auth,authored_synthetic
+REQ-0255,Parents of K-12 students shall receive automated email digests every Friday at 17:00 listing missing assignments and current percentage grades.,Clear,synthetic,education,syn_pat_clr_parent_dig,authored_synthetic
+REQ-0256,"Degree audit reports must validate credit distribution across core, elective, and capstone categories against the student's matriculation catalog year.",Clear,synthetic,education,syn_pat_clr_deg_audit,authored_synthetic
+REQ-0257,"Waitlist promotion notifications sent via SMS and campus email expire after 24 hours, advancing the seat offer to the next waitlisted student if unclaimed.",Clear,synthetic,education,syn_pat_clr_waitlist,authored_synthetic
+REQ-0258,Faculty rubric grading forms must allow integer point assignments per criterion and require a text comment whenever total score falls below 60%.,Clear,synthetic,education,syn_pat_clr_rubric,authored_synthetic
+REQ-0259,Transcript PDF requests verified by alumni shall embed a digitally signed QR verification link verifiable at verify.university.edu.,Clear,synthetic,education,syn_pat_clr_trans_qr,authored_synthetic
+REQ-0260,Quiz question banks randomized per student must draw 20 distinct questions from a pool of at least 60 items without repeats per attempt.,Clear,synthetic,education,syn_pat_clr_qbank_draw,authored_synthetic
+REQ-0261,Students dropping a course before the 14th calendar day of the semester must be removed from the transcript without a 'W' grade notation.,Clear,synthetic,education,syn_pat_clr_drop_census,authored_synthetic
+REQ-0262,Peer review assignments must match each submitted paper to exactly 3 distinct classmates using anonymized numeric aliases.,Clear,synthetic,education,syn_pat_clr_peer_rev,authored_synthetic
+REQ-0263,Library reserve PDFs watermarked with downloader student ID and timestamp must restrict downloads to 10 files per student per day.,Clear,synthetic,education,syn_pat_clr_lib_wm,authored_synthetic
+REQ-0264,The mobile campus app shall display real-time classroom capacity and building room coordinates synced from the Space Management REST API every 5 minutes.,Clear,synthetic,education,syn_pat_clr_room_api,authored_synthetic
+REQ-0265,Scholarship eligibility batch jobs must evaluate cumulative GPA >= 3.50 and enrolled credits >= 12 on the Monday following grade finalization.,Clear,synthetic,education,syn_pat_clr_schol_job,authored_synthetic
+REQ-0266,"FERPA directory-opt-out flags on student profiles must exclude the student's name, email, and enrollment status from public search endpoints.",Clear,synthetic,education,syn_pat_clr_ferpa_opt,authored_synthetic
+REQ-0267,Course evaluations remain strictly anonymous; responses may only be displayed to instructors once at least 5 students submit and final grades are posted.,Clear,synthetic,education,syn_pat_clr_eval_anon,authored_synthetic
+REQ-0268,Interactive SCORM 1.2 and xAPI learning modules shall record completion status and percentage score back to the LMS gradebook upon module exit.,Clear,synthetic,education,syn_pat_clr_scorm_sync,authored_synthetic
+REQ-0269,Exam room seating charts must ensure no two adjacent assigned seats receive the same exam version A or B.,Clear,synthetic,education,syn_pat_clr_seat_ver,authored_synthetic
+REQ-0270,Faculty office-hour booking slots shall enforce 15-minute intervals and prevent double-booking across Google Calendar and LMS schedules.,Clear,synthetic,education,syn_pat_clr_office_hr,authored_synthetic
+REQ-0271,"Research ethics IRB submissions shall require PI electronic signature, protocol PDF, and CITI training expiration check prior to committee routing.",Clear,synthetic,education,syn_pat_clr_irb_gate,authored_synthetic
+REQ-0272,Certificate issuance upon MOOC completion shall generate a unique 16-character verification hash once all graded modules reach at least 80%.,Clear,synthetic,education,syn_pat_clr_mooc_cert,authored_synthetic
+REQ-0273,Soil moisture sensor nodes shall sample volumetric water content every 15 minutes and transmit JSON payloads over LoRaWAN SF7 at 915 MHz.,Clear,synthetic,iot,syn_pat_clr_soil_lora,authored_synthetic
+REQ-0274,"If a smart thermostat loses Wi-Fi connectivity for more than 60 seconds, it must continue running the locally stored 7-day setpoint schedule without rebooting.",Clear,synthetic,iot,syn_pat_clr_thermo_off,authored_synthetic
+REQ-0275,OTA firmware images downloaded by edge gateways shall pass ECDSA P-256 signature verification before writing to the inactive flash partition.,Clear,synthetic,iot,syn_pat_clr_ota_ecdsa,authored_synthetic
+REQ-0276,"When an industrial vibration sensor detects RMS acceleration above 12.0 mm/s for 5 consecutive seconds, the PLC must trip the conveyor emergency relay within 50 milliseconds.",Clear,synthetic,iot,syn_pat_clr_vib_trip,authored_synthetic
+REQ-0277,Every MQTT telemetry connection between smart meters and the ingestion broker shall authenticate using mutual TLS 1.2 with X.509 device certificates.,Clear,synthetic,iot,syn_pat_clr_mqtt_mtls,authored_synthetic
+REQ-0278,Wearable pulse-oximeter bands must advertise BLE 5.0 GATT characteristics at 1 Hz and operate for at least 72 hours on a single 250 mAh charge.,Clear,synthetic,iot,syn_pat_clr_ble_batt,authored_synthetic
+REQ-0279,Cold-storage warehouse gateways shall buffer up to 48 hours of 1-minute temperature readings in local SQLite storage during cellular backhaul outages.,Clear,synthetic,iot,syn_pat_clr_buf_sqlite,authored_synthetic
+REQ-0280,"As a fleet operator, I want GPS asset trackers to switch from 60-second reporting to 10-second intervals whenever ignition state transitions to ON.",Clear,synthetic,iot,syn_pat_clr_gps_ign,authored_synthetic
+REQ-0281,Smart door locks must unlock within 400 milliseconds of receiving an authenticated Zigbee 3.0 command and relock automatically after 30 seconds if the reed sensor remains closed.,Clear,synthetic,iot,syn_pat_clr_lock_zigbee,authored_synthetic
+REQ-0282,Solar inverter telemetry collectors shall poll Modbus TCP registers 40001 through 40120 every 5 seconds and discard readings with invalid CRC checksums.,Clear,synthetic,iot,syn_pat_clr_modbus_crc,authored_synthetic
+REQ-0283,Acoustic glass-break detectors must sample at 16 kHz and trigger an alarm only when both a low-frequency thud (50-150 Hz) and high-frequency shatter (>4 kHz) occur within 500 ms.,Clear,synthetic,iot,syn_pat_clr_glass_freq,authored_synthetic
+REQ-0284,Watchdog timers on agricultural irrigation controllers must force all solenoid valves closed if the microcontroller fails to pet the watchdog within 2 seconds.,Clear,synthetic,iot,syn_pat_clr_wdt_valve,authored_synthetic
+REQ-0285,Automated street-light nodes shall dim LED output to 30% between 00:00 and 05:00 local time unless radar motion sensors detect vehicles within 40 meters.,Clear,synthetic,iot,syn_pat_clr_streetlight,authored_synthetic
+REQ-0286,"Time-series ingestion pipelines must process 100,000 sensor events per second while retaining raw 1-second metrics for 30 days and 5-minute rollups for 5 years.",Clear,synthetic,iot,syn_pat_clr_ts_ingest,authored_synthetic
+REQ-0287,EV fast-charger controllers shall communicate session telemetry using OCPP 2.0.1 over WebSockets and halt current flow within 100 ms upon ground-fault detection.,Clear,synthetic,iot,syn_pat_clr_ocpp_gfci,authored_synthetic
+REQ-0288,Smoke and CO detectors compliant with UL 217 must emit an 85 dBA Temporal-3 horn pattern whenever CO concentration exceeds 70 ppm for 60 minutes.,Clear,synthetic,iot,syn_pat_clr_co_ul217,authored_synthetic
+REQ-0289,Drone geofencing firmware shall prevent takeoff and trigger hover-in-place if GPS coordinates fall within 500 meters of restricted airport polygons.,Clear,synthetic,iot,syn_pat_clr_drone_geo,authored_synthetic
+REQ-0290,"Smart water meters must transmit cumulative flow in liters accurate to +/-1.5% across flow rates from 15 L/h to 2,500 L/h.",Clear,synthetic,iot,syn_pat_clr_water_acc,authored_synthetic
+REQ-0291,"During OTA rollback, if a newly booted image fails three consecutive health-check pings within 90 seconds, the bootloader must revert to the previous verified bank.",Clear,synthetic,iot,syn_pat_clr_ota_rb,authored_synthetic
+REQ-0292,Home automation hubs shall execute Matter 1.2 local scene triggers entirely over LAN with end-to-end latency under 100 milliseconds when WAN is offline.,Clear,synthetic,iot,syn_pat_clr_matter_lan,authored_synthetic
+REQ-0293,Tire-pressure monitoring sensors on commercial trucks shall transmit pressure in kPa (+/-3 kPa accuracy) and internal temperature every 30 seconds while moving.,Clear,synthetic,iot,syn_pat_clr_tpms,authored_synthetic
+REQ-0294,Industrial CNC gateways must reject unsigned configuration payloads and log rejected commands with timestamp and source MAC address.,Clear,synthetic,iot,syn_pat_clr_cnc_sec,authored_synthetic
+REQ-0295,Air quality monitors measuring PM2.5 via laser scattering shall perform a 60-second zero-point purge every 24 hours at 03:00 local time.,Clear,synthetic,iot,syn_pat_clr_pm25_purge,authored_synthetic
+REQ-0296,Smart parking ultrasonic sensors shall publish 'Occupied' status only after detecting a vehicle within 1.8 meters for 4 continuous seconds.,Clear,synthetic,iot,syn_pat_clr_park_deb,authored_synthetic
+REQ-0297,Battery-powered NB-IoT flood sensors must remain in deep sleep drawing under 5 microamps between 6-hour scheduled heartbeats unless water contact closes the interrupt pin.,Clear,synthetic,iot,syn_pat_clr_nbiot_sleep,authored_synthetic
+REQ-0298,Substation relays shall synchronize internal clocks to UTC within +/-1 millisecond using IEEE 1588 PTPv2.,Clear,synthetic,iot,syn_pat_clr_ptp_sync,authored_synthetic
+REQ-0299,"Automated greenhouse misting nozzles shall activate for 12 seconds whenever relative humidity drops below 65% and ambient light exceeds 15,000 lux.",Clear,synthetic,iot,syn_pat_clr_greenhouse,authored_synthetic
+REQ-0300,Medical fridge RFID inventory cabinets must scan passive UHF tags within 2 seconds of door closure and upload delta item counts via HTTPS.,Clear,synthetic,iot,syn_pat_clr_rfid_cab,authored_synthetic
+REQ-0301,Connected dashcams shall overwrite oldest non-event video segments once microSD usage exceeds 85% while locking +/-30 second clips triggered by >2.5g impact.,Clear,synthetic,iot,syn_pat_clr_dash_loop,authored_synthetic
+REQ-0302,Factory robotic arms must disable pneumatic grippers immediately whenever safety light-curtain beam interruption persists longer than 10 milliseconds.,Clear,synthetic,iot,syn_pat_clr_robot_curt,authored_synthetic
+REQ-0303,Smart elevator predictive maintenance agents shall sample motor current at 2 kHz during each ascent and upload FFT spectral summaries after landing.,Clear,synthetic,iot,syn_pat_clr_elev_fft,authored_synthetic
+REQ-0304,Building HVAC controllers using BACnet/IP must clamp supply-air static pressure between 0.5 and 2.5 inches w.c. during occupied hours 07:00-19:00.,Clear,synthetic,iot,syn_pat_clr_bacnet_clamp,authored_synthetic
+REQ-0305,Telemetry compression on satellite buoys shall pack sensor structs into CBOR binary payloads no larger than 50 bytes per transmission.,Clear,synthetic,iot,syn_pat_clr_buoy_cbor,authored_synthetic
+REQ-0306,The mobile banking dashboard shall load account balances quickly after biometric login.,Vague,synthetic,banking,syn_pat_vag_quick_load,authored_synthetic
+REQ-0307,Fraud scoring models must evaluate incoming card transactions efficiently to avoid delaying checkout.,Vague,synthetic,banking,syn_pat_vag_eff_fraud,authored_synthetic
+REQ-0308,The payment gateway should handle high transaction volume during holiday shopping spikes without noticeable slowdowns.,Vague,synthetic,banking,syn_pat_vag_high_vol,authored_synthetic
+REQ-0309,Wire transfer confirmations must be delivered to corporate treasurers in a timely manner.,Vague,synthetic,banking,syn_pat_vag_timely_wire,authored_synthetic
+REQ-0310,The core banking ledger shall support multiple currencies and large numbers of concurrent branch tellers.,Vague,synthetic,banking,syn_pat_vag_multi_curr,authored_synthetic
+REQ-0311,Credit underwriting batch jobs ought to process loan applications rapidly overnight.,Vague,synthetic,banking,syn_pat_vag_rapid_batch,authored_synthetic
+REQ-0312,"As a portfolio manager, I expect the trading terminal to stream market ticks with minimal delay.",Vague,synthetic,banking,syn_pat_vag_min_delay,authored_synthetic
+REQ-0313,Statement PDF downloads must finish within an acceptable time even for accounts with long histories.,Vague,synthetic,banking,syn_pat_vag_accept_time,authored_synthetic
+REQ-0314,The ATM network controller shall maintain high availability across all regional branches.,Vague,synthetic,banking,syn_pat_vag_high_avail,authored_synthetic
+REQ-0315,AML screening rules should minimize false positives while preserving adequate detection accuracy.,Vague,synthetic,banking,syn_pat_vag_adeq_acc,authored_synthetic
+REQ-0316,Inter-service RPC calls inside the clearing platform must consume minimal CPU and memory overhead.,Vague,synthetic,banking,syn_pat_vag_min_cpu,authored_synthetic
+REQ-0317,Customers initiating peer-to-peer transfers should see updated balances almost immediately.,Vague,synthetic,banking,syn_pat_vag_almost_imm,authored_synthetic
+REQ-0318,The treasury risk engine shall recalculate value-at-risk metrics frequently throughout the trading session.,Vague,synthetic,banking,syn_pat_vag_freq_var,authored_synthetic
+REQ-0319,Audit database replicas must retain sufficient historical records for regulatory inspections.,Vague,synthetic,banking,syn_pat_vag_suff_hist,authored_synthetic
+REQ-0320,Credit score inquiries sent to external bureaus need to complete fast enough not to frustrate applicants.,Vague,synthetic,banking,syn_pat_vag_fast_enq,authored_synthetic
+REQ-0321,Check imaging scanners at teller windows should capture crisp images with reasonable file sizes.,Vague,synthetic,banking,syn_pat_vag_reas_size,authored_synthetic
+REQ-0322,The open-banking OAuth server must scale smoothly when several fintech partners query balances simultaneously.,Vague,synthetic,banking,syn_pat_vag_sev_part,authored_synthetic
+REQ-0323,Failed settlement retries should back off gradually before alerting operations teams.,Vague,synthetic,banking,syn_pat_vag_grad_retry,authored_synthetic
+REQ-0324,Password hashing on the wealth portal shall enforce strong computational work factors against brute-force guessing.,Vague,synthetic,banking,syn_pat_vag_strong_hash,authored_synthetic
+REQ-0325,Mobile check deposit uploads ought to use bandwidth economically over cellular connections.,Vague,synthetic,banking,syn_pat_vag_econ_bw,authored_synthetic
+REQ-0326,Database failover between primary and standby banking regions must complete shortly after a node outage.,Vague,synthetic,banking,syn_pat_vag_shortly_fo,authored_synthetic
+REQ-0327,The card tokenization service shall store encryption keys securely with high resilience against tampering.,Vague,synthetic,banking,syn_pat_vag_high_resil,authored_synthetic
+REQ-0328,Merchant settlement payouts should batch cleanly so reconciliation finishes early each morning.,Vague,synthetic,banking,syn_pat_vag_early_recon,authored_synthetic
+REQ-0329,Interest rate simulations for portfolio stress tests must run promptly upon analyst request.,Vague,synthetic,banking,syn_pat_vag_prompt_sim,authored_synthetic
+REQ-0330,Branch queueing kiosks shall support many simultaneous check-ins during busy lunch periods.,Vague,synthetic,banking,syn_pat_vag_many_chk,authored_synthetic
+REQ-0331,The compliance archival service needs to compress call-center recordings tightly to save storage costs.,Vague,synthetic,banking,syn_pat_vag_tight_comp,authored_synthetic
+REQ-0332,Foreign exchange spread feeds shall synchronize regularly with liquidity providers.,Vague,synthetic,banking,syn_pat_vag_reg_sync,authored_synthetic
+REQ-0333,Loan amortization APIs must keep response payloads compact and return results briskly.,Vague,synthetic,banking,syn_pat_vag_brisk_api,authored_synthetic
+REQ-0334,Corporate cash-management dashboards should display consolidated balances across numerous global subsidiaries.,Vague,synthetic,banking,syn_pat_vag_num_subs,authored_synthetic
+REQ-0335,Sanctions list refreshes must propagate swiftly across all regional payment nodes.,Vague,synthetic,banking,syn_pat_vag_swift_prop,authored_synthetic
+REQ-0336,Cardholder dispute portals shall allow uploading several supporting documents per claim without lag.,Vague,synthetic,banking,syn_pat_vag_sev_docs,authored_synthetic
+REQ-0337,Automated collateral valuation jobs need to finish reasonably quickly before market open.,Vague,synthetic,banking,syn_pat_vag_reas_quick,authored_synthetic
+REQ-0338,Cryptographic random number generators for PIN issuance must provide high entropy under heavy load.,Vague,synthetic,banking,syn_pat_vag_high_ent,authored_synthetic
+REQ-0339,The electronic health record viewer must retrieve patient charts quickly during emergency room intake.,Vague,synthetic,healthcare,syn_pat_vag_quick_ehr,authored_synthetic
+REQ-0340,DICOM image streaming from cloud archives should render full-body CT slices rapidly on clinician workstations.,Vague,synthetic,healthcare,syn_pat_vag_rapid_ct,authored_synthetic
+REQ-0341,Vital-sign telemetry alarms must notify ward nurses promptly whenever heart rate anomalies appear.,Vague,synthetic,healthcare,syn_pat_vag_prompt_alm,authored_synthetic
+REQ-0342,The pharmacy dispensing module needs to cross-check drug interactions efficiently across large patient medication lists.,Vague,synthetic,healthcare,syn_pat_vag_eff_drug,authored_synthetic
+REQ-0343,Hospital scheduling software shall handle multiple clinic locations and high volumes of daily appointments.,Vague,synthetic,healthcare,syn_pat_vag_multi_loc,authored_synthetic
+REQ-0344,Telemedicine video feeds ought to preserve adequate audio and visual clarity over residential broadband.,Vague,synthetic,healthcare,syn_pat_vag_adeq_vid,authored_synthetic
+REQ-0345,"As a lab technician, I need specimen tracking queries to complete in a timely manner during morning rounds.",Vague,synthetic,healthcare,syn_pat_vag_timely_lab,authored_synthetic
+REQ-0346,Patient portal databases must stay highly available so patients can view test results reliably.,Vague,synthetic,healthcare,syn_pat_vag_high_avail,authored_synthetic
+REQ-0347,Wearable ECG patches should sample cardiac waveforms frequently enough to detect brief arrhythmias.,Vague,synthetic,healthcare,syn_pat_vag_freq_ecg,authored_synthetic
+REQ-0348,Genomic alignment pipelines must utilize cluster nodes economically to reduce cloud compute overhead.,Vague,synthetic,healthcare,syn_pat_vag_econ_gen,authored_synthetic
+REQ-0349,Clinic check-in tablets shall synchronize offline intake forms shortly after network signal returns.,Vague,synthetic,healthcare,syn_pat_vag_shortly_sync,authored_synthetic
+REQ-0350,Clinical decision support rules ought to surface relevant sepsis warnings early without causing excessive alert fatigue.,Vague,synthetic,healthcare,syn_pat_vag_early_sep,authored_synthetic
+REQ-0351,The radiology reporting server must retain sufficient disk headroom to store busy imaging volumes.,Vague,synthetic,healthcare,syn_pat_vag_suff_disk,authored_synthetic
+REQ-0352,Insurance claim scrubbers should validate billing codes fast enough to keep front-desk queues moving.,Vague,synthetic,healthcare,syn_pat_vag_fast_claim,authored_synthetic
+REQ-0353,Hospital Wi-Fi infusion pumps need to transmit dosing updates reliably with minimal packet loss.,Vague,synthetic,healthcare,syn_pat_vag_min_pkt,authored_synthetic
+REQ-0354,Electronic prescribing interfaces must support numerous regional pharmacy networks simultaneously.,Vague,synthetic,healthcare,syn_pat_vag_num_pharm,authored_synthetic
+REQ-0355,Inpatient bed dashboards should refresh room cleanliness states often throughout shift changes.,Vague,synthetic,healthcare,syn_pat_vag_often_bed,authored_synthetic
+REQ-0356,Automated clinical trial matching algorithms must run smoothly across hundreds of thousands of patient records.,Vague,synthetic,healthcare,syn_pat_vag_smooth_trial,authored_synthetic
+REQ-0357,Pathology whole-slide viewers shall pan and zoom gigapixel scans with low latency on standard hospital PCs.,Vague,synthetic,healthcare,syn_pat_vag_low_lat,authored_synthetic
+REQ-0358,Medical device integration gateways must impose modest network bandwidth demands on legacy ICU subnets.,Vague,synthetic,healthcare,syn_pat_vag_mod_bw,authored_synthetic
+REQ-0359,Discharge summary templates ought to populate patient histories cleanly within an acceptable time.,Vague,synthetic,healthcare,syn_pat_vag_accept_disch,authored_synthetic
+REQ-0360,Blood-bank temperature monitors shall report excursions rapidly so fragile plasma units remain safe.,Vague,synthetic,healthcare,syn_pat_vag_rapid_temp,authored_synthetic
+REQ-0361,Patient intake OCR scanners must extract insurance card text accurately with high throughput.,Vague,synthetic,healthcare,syn_pat_vag_high_tp,authored_synthetic
+REQ-0362,Emergency triage apps should boot up fast on ruggedized ambulance tablets.,Vague,synthetic,healthcare,syn_pat_vag_fast_boot,authored_synthetic
+REQ-0363,FHIR search endpoints must paginate large observation histories efficiently without timing out.,Vague,synthetic,healthcare,syn_pat_vag_eff_fhir,authored_synthetic
+REQ-0364,Surgical scheduling engines need to optimize operating-room utilization tightly across several specialties.,Vague,synthetic,healthcare,syn_pat_vag_sev_spec,authored_synthetic
+REQ-0365,Remote glucose monitoring apps shall drain negligible smartphone battery over a typical workday.,Vague,synthetic,healthcare,syn_pat_vag_neg_batt,authored_synthetic
+REQ-0366,Audit trail queries conducted by privacy officers must execute in a reasonable amount of time.,Vague,synthetic,healthcare,syn_pat_vag_reas_audit,authored_synthetic
+REQ-0367,Public health surveillance feeds should aggregate county infection counts periodically with strong reliability.,Vague,synthetic,healthcare,syn_pat_vag_per_feed,authored_synthetic
+REQ-0368,Rehabilitation portal exercise videos must buffer swiftly even on older mobile devices.,Vague,synthetic,healthcare,syn_pat_vag_swift_vid,authored_synthetic
+REQ-0369,Prior authorization bots ought to check payer portals regularly for status updates.,Vague,synthetic,healthcare,syn_pat_vag_reg_pa,authored_synthetic
+REQ-0370,Clinical NLP de-identification jobs must scrub free-text physician notes thoroughly at scale.,Vague,synthetic,healthcare,syn_pat_vag_scale_nlp,authored_synthetic
+REQ-0371,Nurse call-bell integration services shall deliver room alerts without noticeable lag.,Vague,synthetic,healthcare,syn_pat_vag_notic_lag,authored_synthetic
+REQ-0372,Product search autocomplete must suggest relevant SKUs rapidly as shoppers type.,Vague,synthetic,e-commerce,syn_pat_vag_rapid_ac,authored_synthetic
+REQ-0373,The storefront checkout flow needs to process credit card authorizations quickly to reduce cart abandonment.,Vague,synthetic,e-commerce,syn_pat_vag_quick_pay,authored_synthetic
+REQ-0374,Recommendation carousels shall compute personalized product rankings efficiently during peak traffic.,Vague,synthetic,e-commerce,syn_pat_vag_eff_rec,authored_synthetic
+REQ-0375,Flash sale servers must sustain high performance when large crowds buy limited-edition drops.,Vague,synthetic,e-commerce,syn_pat_vag_high_perf,authored_synthetic
+REQ-0376,Inventory stock counters across multiple regional warehouses ought to synchronize frequently.,Vague,synthetic,e-commerce,syn_pat_vag_multi_wh,authored_synthetic
+REQ-0377,Mobile product pages should display high-resolution gallery images with minimal wait time.,Vague,synthetic,e-commerce,syn_pat_vag_min_wait,authored_synthetic
+REQ-0378,Order tracking webhooks must update customer shipment timelines in a timely manner.,Vague,synthetic,e-commerce,syn_pat_vag_timely_trk,authored_synthetic
+REQ-0379,"As a marketplace vendor, I want bulk CSV catalog uploads to validate and publish promptly.",Vague,synthetic,e-commerce,syn_pat_vag_prompt_csv,authored_synthetic
+REQ-0380,The payment microservice shall handle many simultaneous checkouts without degrading customer experience.,Vague,synthetic,e-commerce,syn_pat_vag_many_chk,authored_synthetic
+REQ-0381,Dynamic pricing jobs must recalculate competitor price adjustments regularly without heavy database load.,Vague,synthetic,e-commerce,syn_pat_vag_reg_price,authored_synthetic
+REQ-0382,Shopping cart sessions should persist reliably for a reasonable duration for guest browsers.,Vague,synthetic,e-commerce,syn_pat_vag_reas_dur,authored_synthetic
+REQ-0383,Return refund processing ought to settle back to buyer accounts shortly after warehouse inspection.,Vague,synthetic,e-commerce,syn_pat_vag_shortly_ref,authored_synthetic
+REQ-0384,Customer review filtering by star rating and verified purchase must return results within an acceptable time.,Vague,synthetic,e-commerce,syn_pat_vag_accept_rev,authored_synthetic
+REQ-0385,Warehouse barcode scanners need to maintain strong wireless connectivity across expansive fulfillment aisles.,Vague,synthetic,e-commerce,syn_pat_vag_strong_wifi,authored_synthetic
+REQ-0386,Gift registry pages shall support several concurrent contributors updating shared wishlists.,Vague,synthetic,e-commerce,syn_pat_vag_sev_contrib,authored_synthetic
+REQ-0387,Coupon validation rules must evaluate complex cart promotions with low computational latency.,Vague,synthetic,e-commerce,syn_pat_vag_low_lat,authored_synthetic
+REQ-0388,CDN edge caches should purge stale SKU pricing rapidly after merchant edits.,Vague,synthetic,e-commerce,syn_pat_vag_rapid_purge,authored_synthetic
+REQ-0389,Checkout fraud checks ought to score risky orders fast enough not to interrupt normal shoppers.,Vague,synthetic,e-commerce,syn_pat_vag_fast_fraud,authored_synthetic
+REQ-0390,Marketplace messaging portals shall archive numerous buyer-seller threads economically.,Vague,synthetic,e-commerce,syn_pat_vag_econ_msg,authored_synthetic
+REQ-0391,Email marketing triggers for back-in-stock alerts need to dispatch notifications swiftly once inventory arrives.,Vague,synthetic,e-commerce,syn_pat_vag_swift_bis,authored_synthetic
+REQ-0392,Subscription billing workers must scale gracefully to handle growing recurring member bases.,Vague,synthetic,e-commerce,syn_pat_vag_scale_sub,authored_synthetic
+REQ-0393,Shipping label generation APIs shall fetch carrier rates smoothly across multiple courier partners.,Vague,synthetic,e-commerce,syn_pat_vag_smooth_lbl,authored_synthetic
+REQ-0394,Merchant analytics dashboards ought to aggregate daily revenue trends briskly.,Vague,synthetic,e-commerce,syn_pat_vag_brisk_dash,authored_synthetic
+REQ-0395,Tax calculation lookups should return accurate jurisdictional rates with high uptime.,Vague,synthetic,e-commerce,syn_pat_vag_high_up,authored_synthetic
+REQ-0396,Mobile shopping apps must keep memory consumption lean on budget smartphones.,Vague,synthetic,e-commerce,syn_pat_vag_lean_mem,authored_synthetic
+REQ-0397,Loyalty point redemptions need to reflect updated balances almost instantaneously.,Vague,synthetic,e-commerce,syn_pat_vag_almost_loy,authored_synthetic
+REQ-0398,Image thumbnails uploaded by sellers should be compressed sufficiently for fast storefront rendering.,Vague,synthetic,e-commerce,syn_pat_vag_suff_img,authored_synthetic
+REQ-0399,Abandoned cart workers ought to scan stale sessions periodically throughout the day.,Vague,synthetic,e-commerce,syn_pat_vag_per_cart,authored_synthetic
+REQ-0400,Live inventory reservation locks must expire fairly quickly if shoppers abandon checkout.,Vague,synthetic,e-commerce,syn_pat_vag_fairly_exp,authored_synthetic
+REQ-0401,Search indexing pipelines shall ingest catalog changes continuously with modest server footprints.,Vague,synthetic,e-commerce,syn_pat_vag_mod_idx,authored_synthetic
+REQ-0402,Wholesale quote PDF generators need to render lengthy multi-page orders cleanly and fast.,Vague,synthetic,e-commerce,syn_pat_vag_fast_pdf,authored_synthetic
+REQ-0403,B2B approval workflows should route large purchase orders promptly to finance leads.,Vague,synthetic,e-commerce,syn_pat_vag_prompt_b2b,authored_synthetic
+REQ-0404,Checkout currency converters must maintain fresh exchange rates with adequate precision.,Vague,synthetic,e-commerce,syn_pat_vag_adeq_fx,authored_synthetic
+REQ-0405,The learning management portal shall load course syllabi and lecture slides quickly during peak exam weeks.,Vague,synthetic,education,syn_pat_vag_quick_lms,authored_synthetic
+REQ-0406,Automated code graders need to evaluate student submissions efficiently when hundreds of learners submit near deadlines.,Vague,synthetic,education,syn_pat_vag_eff_grad,authored_synthetic
+REQ-0407,Online proctoring streams must operate smoothly with minimal bandwidth consumption in dormitories.,Vague,synthetic,education,syn_pat_vag_min_bw,authored_synthetic
+REQ-0408,"As a professor, I need gradebook exports for large lecture cohorts to complete within an acceptable time.",Vague,synthetic,education,syn_pat_vag_accept_gb,authored_synthetic
+REQ-0409,University registration portals shall handle high concurrency when course enrollment opens.,Vague,synthetic,education,syn_pat_vag_high_conc,authored_synthetic
+REQ-0410,Recorded lecture videos ought to start playback rapidly across multiple campus networks.,Vague,synthetic,education,syn_pat_vag_rapid_vid,authored_synthetic
+REQ-0411,Plagiarism scanners must compare submitted essays against numerous academic sources in a timely manner.,Vague,synthetic,education,syn_pat_vag_timely_plag,authored_synthetic
+REQ-0412,Discussion board searches should surface relevant Q&A threads promptly for students studying late.,Vague,synthetic,education,syn_pat_vag_prompt_disc,authored_synthetic
+REQ-0413,Quiz autosave requests must run frequently enough so students rarely lose recent answers.,Vague,synthetic,education,syn_pat_vag_freq_quiz,authored_synthetic
+REQ-0414,Campus shuttle tracking inside the student app ought to refresh bus locations regularly.,Vague,synthetic,education,syn_pat_vag_reg_bus,authored_synthetic
+REQ-0415,Adaptive homework platforms shall generate personalized practice problems fast without stalling.,Vague,synthetic,education,syn_pat_vag_fast_adapt,authored_synthetic
+REQ-0416,Scholarship matching engines must process large applicant pools economically overnight.,Vague,synthetic,education,syn_pat_vag_econ_schol,authored_synthetic
+REQ-0417,Classroom attendance QR check-ins need to validate several hundred students simultaneously without bottlenecks.,Vague,synthetic,education,syn_pat_vag_sev_qr,authored_synthetic
+REQ-0418,Digital library PDF viewers should render heavy textbook pages crisply with low latency.,Vague,synthetic,education,syn_pat_vag_low_pdf,authored_synthetic
+REQ-0419,Degree audit calculators must fetch student transcript histories rapidly during advising appointments.,Vague,synthetic,education,syn_pat_vag_rapid_aud,authored_synthetic
+REQ-0420,Virtual lab containers ought to spin up shortly after a learner launches an assignment.,Vague,synthetic,education,syn_pat_vag_shortly_lab,authored_synthetic
+REQ-0421,Parent notification digests must maintain high deliverability across many email providers.,Vague,synthetic,education,syn_pat_vag_many_mail,authored_synthetic
+REQ-0422,Closed-captioning pipelines for recorded seminars need to achieve sufficient transcription accuracy.,Vague,synthetic,education,syn_pat_vag_suff_cap,authored_synthetic
+REQ-0423,Course waitlist promotion alerts should reach students swiftly before open seats fill.,Vague,synthetic,education,syn_pat_vag_swift_wait,authored_synthetic
+REQ-0424,Alumni transcript verification portals must run reliably with high uptime year-round.,Vague,synthetic,education,syn_pat_vag_high_up,authored_synthetic
+REQ-0425,Peer review assignment matchers ought to distribute essays fairly and quickly across large classes.,Vague,synthetic,education,syn_pat_vag_quick_peer,authored_synthetic
+REQ-0426,Interactive whiteboard sessions in virtual classrooms shall sync strokes almost instantaneously.,Vague,synthetic,education,syn_pat_vag_almost_wb,authored_synthetic
+REQ-0427,Campus space scheduling tools must resolve room conflicts across multiple departments briskly.,Vague,synthetic,education,syn_pat_vag_brisk_room,authored_synthetic
+REQ-0428,Financial aid calculators need to evaluate household records accurately in a reasonable timeframe.,Vague,synthetic,education,syn_pat_vag_reas_aid,authored_synthetic
+REQ-0429,Mobile campus flashcards should work offline and sync progress cleanly with modest data usage.,Vague,synthetic,education,syn_pat_vag_mod_data,authored_synthetic
+REQ-0430,MOOC certificate generators must render verified PDFs rapidly once final grades lock.,Vague,synthetic,education,syn_pat_vag_rapid_cert,authored_synthetic
+REQ-0431,Student advising chatbots ought to retrieve degree catalog rules fast during peak registration.,Vague,synthetic,education,syn_pat_vag_fast_bot,authored_synthetic
+REQ-0432,Automated lecture indexing services shall process audio streams tightly with minimal server cost.,Vague,synthetic,education,syn_pat_vag_min_srv,authored_synthetic
+REQ-0433,Research ethics portal uploads must handle large supporting appendices reliably.,Vague,synthetic,education,syn_pat_vag_large_up,authored_synthetic
+REQ-0434,Exam seating randomizers should assign thousands of candidates smoothly before finals week.,Vague,synthetic,education,syn_pat_vag_smooth_seat,authored_synthetic
+REQ-0435,SIS synchronization workers must keep enrollment rosters adequately current throughout add/drop week.,Vague,synthetic,education,syn_pat_vag_adeq_cur,authored_synthetic
+REQ-0436,Language learning pronunciation drills need to evaluate audio clips swiftly on mid-tier tablets.,Vague,synthetic,education,syn_pat_vag_swift_pron,authored_synthetic
+REQ-0437,Faculty rubric summaries shall aggregate section outcomes promptly at term end.,Vague,synthetic,education,syn_pat_vag_prompt_rub,authored_synthetic
+REQ-0438,Edge gateways shall aggregate sensor telemetry efficiently before forwarding batches to the cloud.,Vague,synthetic,iot,syn_pat_vag_eff_edge,authored_synthetic
+REQ-0439,Smart door locks must respond quickly when homeowners tap unlock in the mobile app.,Vague,synthetic,iot,syn_pat_vag_quick_lock,authored_synthetic
+REQ-0440,Industrial vibration monitors need to detect abnormal bearing wear early enough to prevent downtime.,Vague,synthetic,iot,syn_pat_vag_early_vib,authored_synthetic
+REQ-0441,Firmware OTA rollouts should deploy across multiple device fleets reliably without saturating local Wi-Fi.,Vague,synthetic,iot,syn_pat_vag_multi_ota,authored_synthetic
+REQ-0442,Battery-powered agricultural probes must conserve power aggressively to achieve long field life.,Vague,synthetic,iot,syn_pat_vag_long_batt,authored_synthetic
+REQ-0443,Telemetry ingestion brokers shall sustain high throughput across large numbers of connected sensors.,Vague,synthetic,iot,syn_pat_vag_high_tp,authored_synthetic
+REQ-0444,Smart thermostats ought to adjust HVAC staging gradually to maintain comfortable room climates.,Vague,synthetic,iot,syn_pat_vag_grad_hvac,authored_synthetic
+REQ-0445,Autonomous delivery robots must process LiDAR point clouds fast to avoid moving pedestrians.,Vague,synthetic,iot,syn_pat_vag_fast_lidar,authored_synthetic
+REQ-0446,Cold-chain temperature loggers should sample ambient conditions frequently during long-haul freight transit.,Vague,synthetic,iot,syn_pat_vag_freq_cold,authored_synthetic
+REQ-0447,Connected dashcams need to compress high-definition road footage tightly while retaining adequate visual detail.,Vague,synthetic,iot,syn_pat_vag_adeq_vid,authored_synthetic
+REQ-0448,Substation grid controllers shall isolate short-circuit faults rapidly to protect downstream transformers.,Vague,synthetic,iot,syn_pat_vag_rapid_fault,authored_synthetic
+REQ-0449,Wearable fitness trackers must sync step and sleep logs shortly after coming into smartphone range.,Vague,synthetic,iot,syn_pat_vag_shortly_ble,authored_synthetic
+REQ-0450,LoRaWAN gateways ought to handle several thousand uplink frames cleanly in dense urban deployments.,Vague,synthetic,iot,syn_pat_vag_sev_lora,authored_synthetic
+REQ-0451,Smart streetlamps should brighten promptly when vehicles or cyclists enter the roadway.,Vague,synthetic,iot,syn_pat_vag_prompt_lamp,authored_synthetic
+REQ-0452,Warehouse AGVs must coordinate navigation paths smoothly to minimize aisle congestion.,Vague,synthetic,iot,syn_pat_vag_smooth_agv,authored_synthetic
+REQ-0453,Water leak detectors need to dispatch homeowner push notifications in a timely manner.,Vague,synthetic,iot,syn_pat_vag_timely_leak,authored_synthetic
+REQ-0454,Embedded device bootloaders shall verify firmware signatures swiftly with minimal RAM overhead.,Vague,synthetic,iot,syn_pat_vag_min_ram,authored_synthetic
+REQ-0455,Time-series databases storing factory metrics must retain sufficient history for seasonal trend analysis.,Vague,synthetic,iot,syn_pat_vag_suff_hist,authored_synthetic
+REQ-0456,EV charging stations ought to negotiate power sharing dynamically across multiple active bays.,Vague,synthetic,iot,syn_pat_vag_multi_ev,authored_synthetic
+REQ-0457,Voice-activated smart speakers must wake and stream audio commands with low latency.,Vague,synthetic,iot,syn_pat_vag_low_lat,authored_synthetic
+REQ-0458,Satellite ocean buoys shall transmit compressed weather packets economically over expensive links.,Vague,synthetic,iot,syn_pat_vag_econ_sat,authored_synthetic
+REQ-0459,Factory safety light curtains need to halt robotic actuators almost instantaneously upon breach.,Vague,synthetic,iot,syn_pat_vag_almost_curt,authored_synthetic
+REQ-0460,Smart irrigation valves should water turf zones periodically using reasonable moisture thresholds.,Vague,synthetic,iot,syn_pat_vag_reas_moist,authored_synthetic
+REQ-0461,Predictive maintenance analytics must run regularly on edge GPUs with a lean memory footprint.,Vague,synthetic,iot,syn_pat_vag_lean_gpu,authored_synthetic
+REQ-0462,Air quality monitors ought to calibrate optical dust sensors often to ensure decent accuracy.,Vague,synthetic,iot,syn_pat_vag_decent_acc,authored_synthetic
+REQ-0463,Connected medical inhalers shall log actuation events reliably for a considerable duration offline.,Vague,synthetic,iot,syn_pat_vag_consid_dur,authored_synthetic
+REQ-0464,Home Matter controllers must execute multi-room lighting scenes briskly when WAN is unreachable.,Vague,synthetic,iot,syn_pat_vag_brisk_mat,authored_synthetic
+REQ-0465,Fleet GPS trackers need to wake from sleep rapidly once vehicle motion resumes.,Vague,synthetic,iot,syn_pat_vag_rapid_gps,authored_synthetic
+REQ-0466,Drone collision-avoidance radar shall scan nearby airspace continuously with modest power draw.,Vague,synthetic,iot,syn_pat_vag_mod_pwr,authored_synthetic
+REQ-0467,Smart parking cameras must recognize license plates accurately even under poor lighting.,Vague,synthetic,iot,syn_pat_vag_poor_light,authored_synthetic
+REQ-0468,Remote wind-turbine SCADA links should tolerate transient packet drops gracefully without losing many samples.,Vague,synthetic,iot,syn_pat_vag_many_samp,authored_synthetic
+REQ-0469,RFID portal gates at loading docks need to read tagged pallets swiftly as forklifts pass through.,Vague,synthetic,iot,syn_pat_vag_swift_rfid,authored_synthetic
+REQ-0470,Aquaculture dissolved-oxygen probes must maintain high uptime in harsh saltwater environments.,Vague,synthetic,iot,syn_pat_vag_high_up,authored_synthetic
+REQ-0471,The mobile banking app shall offer a user-friendly interface for reviewing monthly spending categories.,Subjective,synthetic,banking,syn_pat_subj_uf,authored_synthetic
+REQ-0472,"Wealth management dashboards must look sleek, modern, and trustworthy to high-net-worth clients.",Subjective,synthetic,banking,syn_pat_subj_sleek,authored_synthetic
+REQ-0473,Wire transfer approval screens should feel intuitive so finance officers make fewer navigation mistakes.,Subjective,synthetic,banking,syn_pat_subj_intuit,authored_synthetic
+REQ-0474,Loan application forms need to be simple and convenient for first-time homebuyers to complete.,Subjective,synthetic,banking,syn_pat_subj_simp_conv,authored_synthetic
+REQ-0475,"Quarterly PDF investment reports shall feature an attractive, executive-ready visual layout.",Subjective,synthetic,banking,syn_pat_subj_attract,authored_synthetic
+REQ-0476,"As a branch teller, I want the customer lookup screen to be easy to learn with minimal training.",Subjective,synthetic,banking,syn_pat_subj_easy_learn,authored_synthetic
+REQ-0477,Error alerts during failed card checkouts must read naturally and politely rather than sounding robotic.,Subjective,synthetic,banking,syn_pat_subj_polite,authored_synthetic
+REQ-0478,"The corporate treasury portal should present cash-flow charts in a clean, uncluttered format.",Subjective,synthetic,banking,syn_pat_subj_unclutt,authored_synthetic
+REQ-0479,Mobile check deposit guidance overlays ought to feel effortless and reassuring to elderly customers.,Subjective,synthetic,banking,syn_pat_subj_effortless,authored_synthetic
+REQ-0480,"Digital banking branding across web and mobile clients shall project a conservative, professional appearance.",Subjective,synthetic,banking,syn_pat_subj_prof,authored_synthetic
+REQ-0481,"Savings goal trackers should motivate users with playful, pleasing micro-animations.",Subjective,synthetic,banking,syn_pat_subj_pleasing,authored_synthetic
+REQ-0482,The open-banking consent flow must look transparent and comforting to privacy-conscious retail users.,Subjective,synthetic,banking,syn_pat_subj_comfort,authored_synthetic
+REQ-0483,Fraud alert SMS wording needs to appear credible and immediately understandable to cardholders.,Subjective,synthetic,banking,syn_pat_subj_underst,authored_synthetic
+REQ-0484,Credit card comparison tables on the public website shall be visually appealing and straightforward.,Subjective,synthetic,banking,syn_pat_subj_straight,authored_synthetic
+REQ-0485,Passwordless passkey onboarding screens ought to feel seamless and frustration-free.,Subjective,synthetic,banking,syn_pat_subj_seamless,authored_synthetic
+REQ-0486,Merchant settlement portals must provide convenient filtering tools that accountants find enjoyable.,Subjective,synthetic,banking,syn_pat_subj_enjoy,authored_synthetic
+REQ-0487,"Chatbot responses inside retail banking support should sound warm, helpful, and empathetic.",Subjective,synthetic,banking,syn_pat_subj_warm,authored_synthetic
+REQ-0488,Investment portfolio pie charts need tasteful color combinations harmonious in dark and light themes.,Subjective,synthetic,banking,syn_pat_subj_tasteful,authored_synthetic
+REQ-0489,"The mortgage pre-qualification wizard shall guide applicants along a logical, common-sense path.",Subjective,synthetic,banking,syn_pat_subj_common,authored_synthetic
+REQ-0490,"ATM touchscreens must present familiar, self-explanatory icons for cash withdrawal and balance checks.",Subjective,synthetic,banking,syn_pat_subj_selfexp,authored_synthetic
+REQ-0491,Foreign currency calculators ought to be super easy to locate on the travel-card landing page.,Subjective,synthetic,banking,syn_pat_subj_supereasy,authored_synthetic
+REQ-0492,Risk compliance heatmaps should highlight exposures in an eye-catching yet refined style.,Subjective,synthetic,banking,syn_pat_subj_refined,authored_synthetic
+REQ-0493,"Customer onboarding welcome emails must strike an inviting, friendly tone.",Subjective,synthetic,banking,syn_pat_subj_friendly,authored_synthetic
+REQ-0494,Commercial loan document uploaders need to appear polished and reassuring during sensitive submissions.,Subjective,synthetic,banking,syn_pat_subj_polished,authored_synthetic
+REQ-0495,Stock trading watchlists shall offer effortless customization tailored to personal preferences.,Subjective,synthetic,banking,syn_pat_subj_pref,authored_synthetic
+REQ-0496,Tax document download portals should be hassle-free for seasonal filers.,Subjective,synthetic,banking,syn_pat_subj_hassle,authored_synthetic
+REQ-0497,Split-bill workflows in the P2P wallet ought to feel natural and engaging for younger users.,Subjective,synthetic,banking,syn_pat_subj_engaging,authored_synthetic
+REQ-0498,Dispute submission pages must avoid intimidating legal jargon and keep explanations clear-sounding.,Subjective,synthetic,banking,syn_pat_subj_jargon,authored_synthetic
+REQ-0499,"Admin audit dashboards need an organized, pleasant aesthetic for daily analyst reviews.",Subjective,synthetic,banking,syn_pat_subj_aesthetic,authored_synthetic
+REQ-0500,Biometric setup prompts should explain security benefits persuasively without annoying users.,Subjective,synthetic,banking,syn_pat_subj_annoy,authored_synthetic
+REQ-0501,"Financial literacy articles embedded in the app must look crisp, readable, and visually balanced.",Subjective,synthetic,banking,syn_pat_subj_balanced,authored_synthetic
+REQ-0502,Account closure surveys ought to feel respectful and non-intrusive.,Subjective,synthetic,banking,syn_pat_subj_respect,authored_synthetic
+REQ-0503,"Private-client concierge messaging needs to deliver a premium, high-touch visual feel.",Subjective,synthetic,banking,syn_pat_subj_premium,authored_synthetic
+REQ-0504,The patient portal shall provide a user-friendly interface so seniors can view lab results effortlessly.,Subjective,synthetic,healthcare,syn_pat_subj_uf,authored_synthetic
+REQ-0505,Clinician EHR charting screens must feel intuitive and reduce visual clutter during busy rounds.,Subjective,synthetic,healthcare,syn_pat_subj_intuit,authored_synthetic
+REQ-0506,"Telehealth waiting rooms ought to display calm, soothing visuals that help anxious patients relax.",Subjective,synthetic,healthcare,syn_pat_subj_soothing,authored_synthetic
+REQ-0507,"Medication reminder notifications should adopt an encouraging, empathetic tone for chronic-care users.",Subjective,synthetic,healthcare,syn_pat_subj_emp,authored_synthetic
+REQ-0508,Pharmacy e-prescribing workflows need to be simple and convenient for family physicians.,Subjective,synthetic,healthcare,syn_pat_subj_simp_conv,authored_synthetic
+REQ-0509,"Appointment booking calendars must appear clean, modern, and easy to read on small phones.",Subjective,synthetic,healthcare,syn_pat_subj_modern,authored_synthetic
+REQ-0510,"As a ward nurse, I want shift-handoff summaries to use familiar, naturally understandable layouts.",Subjective,synthetic,healthcare,syn_pat_subj_familiar,authored_synthetic
+REQ-0511,"Patient discharge instructions printed at checkout should look reassuring, well-organized, and friendly.",Subjective,synthetic,healthcare,syn_pat_subj_friendly,authored_synthetic
+REQ-0512,Radiology dark-room viewers need an aesthetically pleasing contrast palette easy on doctors' eyes.,Subjective,synthetic,healthcare,syn_pat_subj_pleasing,authored_synthetic
+REQ-0513,Symptom checker chatbots ought to communicate with warmth and compassion while avoiding cold jargon.,Subjective,synthetic,healthcare,syn_pat_subj_warm,authored_synthetic
+REQ-0514,"Pediatric immunization trackers should incorporate playful, attractive illustrations appealing to parents.",Subjective,synthetic,healthcare,syn_pat_subj_attract,authored_synthetic
+REQ-0515,Hospital kiosk check-in flows must be self-explanatory enough for walk-in visitors.,Subjective,synthetic,healthcare,syn_pat_subj_selfexp,authored_synthetic
+REQ-0516,"Mental health journaling apps need an inviting, stigma-free aesthetic.",Subjective,synthetic,healthcare,syn_pat_subj_inviting,authored_synthetic
+REQ-0517,Insurance explanation-of-benefits statements ought to read clearly and feel transparent to patients.,Subjective,synthetic,healthcare,syn_pat_subj_transp,authored_synthetic
+REQ-0518,Clinical trial recruitment portals shall project clinical credibility and a professional appearance.,Subjective,synthetic,healthcare,syn_pat_subj_prof,authored_synthetic
+REQ-0519,Physical therapy exercise video players must be effortless to navigate with one hand.,Subjective,synthetic,healthcare,syn_pat_subj_effort,authored_synthetic
+REQ-0520,Allergy alert popups should grab clinician attention gracefully without looking overly jarring.,Subjective,synthetic,healthcare,syn_pat_subj_grace,authored_synthetic
+REQ-0521,"Lab order requisition screens need straightforward, common-sense grouping of blood panels.",Subjective,synthetic,healthcare,syn_pat_subj_common,authored_synthetic
+REQ-0522,Remote blood-pressure dashboards ought to feel comforting and empowering for home patients.,Subjective,synthetic,healthcare,syn_pat_subj_empower,authored_synthetic
+REQ-0523,"Surgery prep checklists in the mobile app should present instructions in a gentle, digestible way.",Subjective,synthetic,healthcare,syn_pat_subj_digest,authored_synthetic
+REQ-0524,Electronic consent signatures must feel seamless and trustworthy to surgical candidates.,Subjective,synthetic,healthcare,syn_pat_subj_seamless,authored_synthetic
+REQ-0525,Dental imaging galleries need a polished presentation suitable for chairside patient consultations.,Subjective,synthetic,healthcare,syn_pat_subj_polished,authored_synthetic
+REQ-0526,Billing inquiry forms should be hassle-free and courteous when patients dispute charges.,Subjective,synthetic,healthcare,syn_pat_subj_hassle,authored_synthetic
+REQ-0527,Nutrition tracking widgets ought to offer pleasant daily summaries that motivate healthy habits.,Subjective,synthetic,healthcare,syn_pat_subj_pleasant,authored_synthetic
+REQ-0528,Nurse staffing calendars must look neat and balanced across crowded schedule grids.,Subjective,synthetic,healthcare,syn_pat_subj_neat,authored_synthetic
+REQ-0529,Caregiver collaboration feeds should feel cohesive and harmonious across mobile and desktop.,Subjective,synthetic,healthcare,syn_pat_subj_harm,authored_synthetic
+REQ-0530,"Medical device setup wizards need simple, intuitive illustrations understandable without manuals.",Subjective,synthetic,healthcare,syn_pat_subj_man,authored_synthetic
+REQ-0531,"Visitor badge kiosks ought to project a welcoming, orderly hospital lobby impression.",Subjective,synthetic,healthcare,syn_pat_subj_welc,authored_synthetic
+REQ-0532,Prescription refill buttons must be easy to spot and convenient to tap.,Subjective,synthetic,healthcare,syn_pat_subj_spot,authored_synthetic
+REQ-0533,"Public health vaccination maps should look vibrant, crisp, and compelling to citizens.",Subjective,synthetic,healthcare,syn_pat_subj_vibrant,authored_synthetic
+REQ-0534,Pathology analytics portals need an uncluttered workspace suited for long diagnostic sessions.,Subjective,synthetic,healthcare,syn_pat_subj_unclutt,authored_synthetic
+REQ-0535,Hospital feedback surveys ought to feel respectful and non-burdensome after discharge.,Subjective,synthetic,healthcare,syn_pat_subj_respect,authored_synthetic
+REQ-0536,"Sleep-apnea companion apps should display nightly trends in a serene, understated style.",Subjective,synthetic,healthcare,syn_pat_subj_serene,authored_synthetic
+REQ-0537,"The online storefront shall deliver an attractive, modern shopping experience that delights visitors.",Subjective,synthetic,e-commerce,syn_pat_subj_attract,authored_synthetic
+REQ-0538,"Checkout workflows must be simple, convenient, and frictionless so buyers enjoy completing purchases.",Subjective,synthetic,e-commerce,syn_pat_subj_simp_conv,authored_synthetic
+REQ-0539,Product filtering sidebars ought to feel intuitive for shoppers browsing unfamiliar categories.,Subjective,synthetic,e-commerce,syn_pat_subj_intuit,authored_synthetic
+REQ-0540,"Apparel lookbook galleries need a stylish, magazine-worthy presentation.",Subjective,synthetic,e-commerce,syn_pat_subj_stylish,authored_synthetic
+REQ-0541,"Customer support chat messages should sound upbeat, friendly, and personable.",Subjective,synthetic,e-commerce,syn_pat_subj_friendly,authored_synthetic
+REQ-0542,"Seller inventory dashboards must offer a clean, uncluttered interface easy for small merchants to learn.",Subjective,synthetic,e-commerce,syn_pat_subj_clean,authored_synthetic
+REQ-0543,Gift wrapping selectors at checkout ought to feel festive and appealing during holiday campaigns.,Subjective,synthetic,e-commerce,syn_pat_subj_appeal,authored_synthetic
+REQ-0544,"Mobile product zoom gestures need to feel smooth, natural, and effortless.",Subjective,synthetic,e-commerce,syn_pat_subj_effort,authored_synthetic
+REQ-0545,Order confirmation pages should look polished and reassure first-time buyers.,Subjective,synthetic,e-commerce,syn_pat_subj_polished,authored_synthetic
+REQ-0546,Flash sale countdown banners must appear exciting and eye-catching without looking tacky.,Subjective,synthetic,e-commerce,syn_pat_subj_tacky,authored_synthetic
+REQ-0547,Size recommendation popups ought to be user-friendly and trustworthy for clothing shoppers.,Subjective,synthetic,e-commerce,syn_pat_subj_uf,authored_synthetic
+REQ-0548,Customer review cards need balanced typography that feels credible and easy to scan.,Subjective,synthetic,e-commerce,syn_pat_subj_scan,authored_synthetic
+REQ-0549,"Luxury watch product pages shall convey prestige through refined, minimalist aesthetics.",Subjective,synthetic,e-commerce,syn_pat_subj_minimal_aes,authored_synthetic
+REQ-0550,Return initiation portals must feel hassle-free and sympathetic rather than punitive.,Subjective,synthetic,e-commerce,syn_pat_subj_hassle,authored_synthetic
+REQ-0551,Search result grids ought to maintain a pleasing visual rhythm across desktop and mobile.,Subjective,synthetic,e-commerce,syn_pat_subj_rhythm,authored_synthetic
+REQ-0552,"Abandoned cart reminder emails should strike a playful, non-pushy tone.",Subjective,synthetic,e-commerce,syn_pat_subj_pushy,authored_synthetic
+REQ-0553,"Loyalty tier badges need vibrant, collectible designs that excite repeat customers.",Subjective,synthetic,e-commerce,syn_pat_subj_vibrant,authored_synthetic
+REQ-0554,"As a marketplace seller, I want onboarding guides to be self-explanatory and welcoming.",Subjective,synthetic,e-commerce,syn_pat_subj_selfexp,authored_synthetic
+REQ-0555,Payment method icons at checkout must look familiar and inspire instant buyer confidence.,Subjective,synthetic,e-commerce,syn_pat_subj_famil,authored_synthetic
+REQ-0556,"Wholesale B2B catalog portals should project a sober, professional B2B appearance.",Subjective,synthetic,e-commerce,syn_pat_subj_prof,authored_synthetic
+REQ-0557,Live unboxing video embeds ought to integrate seamlessly into product descriptions.,Subjective,synthetic,e-commerce,syn_pat_subj_seam,authored_synthetic
+REQ-0558,Shopping cart drawers need crisp spacing and tasteful micro-interactions when items are added.,Subjective,synthetic,e-commerce,syn_pat_subj_taste,authored_synthetic
+REQ-0559,Promo code input boxes should be easy to notice without distracting from the primary pay button.,Subjective,synthetic,e-commerce,syn_pat_subj_notice,authored_synthetic
+REQ-0560,Custom engraving previews must appear realistic and charming before ordering.,Subjective,synthetic,e-commerce,syn_pat_subj_charm,authored_synthetic
+REQ-0561,Grocery delivery slot pickers ought to feel straightforward and stress-free on mobile.,Subjective,synthetic,e-commerce,syn_pat_subj_stress,authored_synthetic
+REQ-0562,"Marketplace dispute notifications must adopt a balanced, diplomatic wording.",Subjective,synthetic,e-commerce,syn_pat_subj_diplom,authored_synthetic
+REQ-0563,"Curated gift guides should feel thoughtful, inspiring, and enjoyable to browse.",Subjective,synthetic,e-commerce,syn_pat_subj_enjoy,authored_synthetic
+REQ-0564,"Digital receipt emails need a neat, concise layout pleasant to archive.",Subjective,synthetic,e-commerce,syn_pat_subj_neat,authored_synthetic
+REQ-0565,Account preference centers ought to look transparent and respectful of shopper privacy.,Subjective,synthetic,e-commerce,syn_pat_subj_transp,authored_synthetic
+REQ-0566,Store locator maps must feel responsive and intuitive when zooming into neighborhoods.,Subjective,synthetic,e-commerce,syn_pat_subj_map,authored_synthetic
+REQ-0567,Subscription box customization flows need to be fun and effortless to tweak.,Subjective,synthetic,e-commerce,syn_pat_subj_fun,authored_synthetic
+REQ-0568,"Vendor payout summaries should present numbers in a soothing, straightforward design.",Subjective,synthetic,e-commerce,syn_pat_subj_straight,authored_synthetic
+REQ-0569,Holiday homepage themes ought to balance warmth with brand elegance.,Subjective,synthetic,e-commerce,syn_pat_subj_eleg,authored_synthetic
+REQ-0570,"The student LMS dashboard shall provide a user-friendly, inviting hub for daily coursework.",Subjective,synthetic,education,syn_pat_subj_uf,authored_synthetic
+REQ-0571,Course authoring tools must feel intuitive so non-technical faculty build modules comfortably.,Subjective,synthetic,education,syn_pat_subj_intuit,authored_synthetic
+REQ-0572,"Interactive math tutorials for elementary students ought to look colorful, playful, and engaging.",Subjective,synthetic,education,syn_pat_subj_playful,authored_synthetic
+REQ-0573,Online exam interfaces need to look calm and distraction-free so test-takers feel at ease.,Subjective,synthetic,education,syn_pat_subj_calm,authored_synthetic
+REQ-0574,Gradebook screens must be simple and convenient for teaching assistants to navigate.,Subjective,synthetic,education,syn_pat_subj_simp_conv,authored_synthetic
+REQ-0575,"University admissions portals should project academic prestige and a modern, polished look.",Subjective,synthetic,education,syn_pat_subj_polished,authored_synthetic
+REQ-0576,"Peer-review feedback prompts ought to encourage constructive, polite student critiques.",Subjective,synthetic,education,syn_pat_subj_polite,authored_synthetic
+REQ-0577,"As a parent, I want weekly progress reports to look clean, warm, and naturally understandable.",Subjective,synthetic,education,syn_pat_subj_warm,authored_synthetic
+REQ-0578,Virtual study rooms need an appealing layout that fosters comfortable group collaboration.,Subjective,synthetic,education,syn_pat_subj_appeal,authored_synthetic
+REQ-0579,Coding sandbox editors must feel familiar and pleasant for introductory CS freshmen.,Subjective,synthetic,education,syn_pat_subj_famil,authored_synthetic
+REQ-0580,Course catalog search pages ought to be effortless to browse when planning semesters.,Subjective,synthetic,education,syn_pat_subj_effort,authored_synthetic
+REQ-0581,"Digital certificates awarded upon graduation must feature an elegant, dignified visual style.",Subjective,synthetic,education,syn_pat_subj_eleg,authored_synthetic
+REQ-0582,"Campus mobile maps should use crisp, attractive landmarks easy for newcomers to interpret.",Subjective,synthetic,education,syn_pat_subj_attract,authored_synthetic
+REQ-0583,Discussion forum threads need neat visual hierarchy so long debates stay enjoyable to read.,Subjective,synthetic,education,syn_pat_subj_neat,authored_synthetic
+REQ-0584,Automated tutor hints ought to sound encouraging and patient rather than condescending.,Subjective,synthetic,education,syn_pat_subj_patient,authored_synthetic
+REQ-0585,"Scholarship portals must present eligibility checklists in a clear-sounding, reassuring manner.",Subjective,synthetic,education,syn_pat_subj_reassur,authored_synthetic
+REQ-0586,Language-learning flashcards should incorporate tasteful gamification that keeps learners motivated.,Subjective,synthetic,education,syn_pat_subj_taste,authored_synthetic
+REQ-0587,Library discovery interfaces need to feel seamless and intuitive for undergraduate researchers.,Subjective,synthetic,education,syn_pat_subj_seam,authored_synthetic
+REQ-0588,"Syllabus templates ought to offer professional, cohesive formatting across departments.",Subjective,synthetic,education,syn_pat_subj_prof,authored_synthetic
+REQ-0589,Attendance check-in screens must be self-explanatory for first-day attendees.,Subjective,synthetic,education,syn_pat_subj_selfexp,authored_synthetic
+REQ-0590,Accessibility preference panels should feel empowering and respectful to neurodiverse learners.,Subjective,synthetic,education,syn_pat_subj_empower,authored_synthetic
+REQ-0591,Academic advising calendars ought to make booking slots straightforward and stress-free.,Subjective,synthetic,education,syn_pat_subj_stress,authored_synthetic
+REQ-0592,"Alumni donor portals need an inspiring, visually compelling design.",Subjective,synthetic,education,syn_pat_subj_compel,authored_synthetic
+REQ-0593,Lab safety quizzes must explain incorrect answers politely and persuasively.,Subjective,synthetic,education,syn_pat_subj_persuas,authored_synthetic
+REQ-0594,"Recorded lecture players should present slide transitions in a smooth, eye-pleasing way.",Subjective,synthetic,education,syn_pat_subj_pleas,authored_synthetic
+REQ-0595,Faculty research profiles ought to appear refined and authoritative.,Subjective,synthetic,education,syn_pat_subj_refined,authored_synthetic
+REQ-0596,"Dormitory maintenance request apps need simple, common-sense categorization.",Subjective,synthetic,education,syn_pat_subj_common,authored_synthetic
+REQ-0597,MOOC landing pages must look vibrant and exciting to prospective adult learners.,Subjective,synthetic,education,syn_pat_subj_vibrant,authored_synthetic
+REQ-0598,Student financial aid letters should read empathetically and feel transparent.,Subjective,synthetic,education,syn_pat_subj_emp,authored_synthetic
+REQ-0599,Classroom polling widgets ought to feel lively and effortless to answer during lectures.,Subjective,synthetic,education,syn_pat_subj_lively,authored_synthetic
+REQ-0600,Capstone project showcases need an uncluttered gallery layout that highlights student work.,Subjective,synthetic,education,syn_pat_subj_unclutt,authored_synthetic
+REQ-0601,Writing-center scheduling tools should feel welcoming and non-intimidating to shy freshmen.,Subjective,synthetic,education,syn_pat_subj_welc,authored_synthetic
+REQ-0602,"Mobile grade notifications must deliver feedback in a gentle, constructive tone.",Subjective,synthetic,education,syn_pat_subj_gentle,authored_synthetic
+REQ-0603,"The smart-home companion app shall offer a user-friendly, intuitive control deck for lighting scenes.",Subjective,synthetic,iot,syn_pat_subj_uf,authored_synthetic
+REQ-0604,"Wall-mounted smart thermostats must feature a sleek, minimalist aesthetic matching modern interiors.",Subjective,synthetic,iot,syn_pat_subj_sleek,authored_synthetic
+REQ-0605,"Voice assistant chimes on kitchen displays ought to sound pleasant, natural, and non-intrusive.",Subjective,synthetic,iot,syn_pat_subj_pleas,authored_synthetic
+REQ-0606,"Wearable fitness watches need comfortable, attractive watch-face designs appealing to daily commuters.",Subjective,synthetic,iot,syn_pat_subj_attract,authored_synthetic
+REQ-0607,Smart doorbell mobile setup should be simple and effortless for non-technical homeowners.,Subjective,synthetic,iot,syn_pat_subj_simp,authored_synthetic
+REQ-0608,"Industrial SCADA control panels must present plant schematics in a clean, uncluttered visual style.",Subjective,synthetic,iot,syn_pat_subj_unclutt,authored_synthetic
+REQ-0609,Connected vehicle infotainment screens ought to feel familiar and easy to glance at while parked.,Subjective,synthetic,iot,syn_pat_subj_famil,authored_synthetic
+REQ-0610,Robot vacuum mapping editors should be convenient and fun for families to customize room names.,Subjective,synthetic,iot,syn_pat_subj_conv_fun,authored_synthetic
+REQ-0611,Air quality indicator LEDs must glow softly in tasteful colors suitable for bedrooms.,Subjective,synthetic,iot,syn_pat_subj_taste,authored_synthetic
+REQ-0612,Smart irrigation mobile dashboards ought to appear polished and immediately understandable to landscapers.,Subjective,synthetic,iot,syn_pat_subj_polished,authored_synthetic
+REQ-0613,"Fleet manager portals need an intuitive, common-sense layout for reviewing vehicle routes.",Subjective,synthetic,iot,syn_pat_subj_common,authored_synthetic
+REQ-0614,"Automated pet feeder apps should project a warm, playful personality.",Subjective,synthetic,iot,syn_pat_subj_playful,authored_synthetic
+REQ-0615,Hospital smart-bed remotes must feel self-explanatory for recovering patients.,Subjective,synthetic,iot,syn_pat_subj_selfexp,authored_synthetic
+REQ-0616,Energy-saving recommendations in smart meter portals ought to sound encouraging rather than preachy.,Subjective,synthetic,iot,syn_pat_subj_preachy,authored_synthetic
+REQ-0617,"Drone controller telemetry HUDs need a crisp, visually balanced layout.",Subjective,synthetic,iot,syn_pat_subj_bal,authored_synthetic
+REQ-0618,Smart lock keypad illumination should look modern and refined at night.,Subjective,synthetic,iot,syn_pat_subj_modern,authored_synthetic
+REQ-0619,Greenhouse monitoring tablets ought to be easy to learn for seasonal farm workers.,Subjective,synthetic,iot,syn_pat_subj_easy,authored_synthetic
+REQ-0620,Baby monitor night-vision feeds must feel comforting and trustworthy to new parents.,Subjective,synthetic,iot,syn_pat_subj_comfort,authored_synthetic
+REQ-0621,"EV charger kiosk screens need straightforward, frustration-free guidance for travelers.",Subjective,synthetic,iot,syn_pat_subj_straight,authored_synthetic
+REQ-0622,"Wearable posture trainers ought to vibrate gently in a subtle, polite manner.",Subjective,synthetic,iot,syn_pat_subj_gentle,authored_synthetic
+REQ-0623,Smart mirror interfaces should blend seamlessly into bathroom decor with tasteful widgets.,Subjective,synthetic,iot,syn_pat_subj_seam,authored_synthetic
+REQ-0624,"Factory floor Andon display boards must look authoritative, neat, and compelling.",Subjective,synthetic,iot,syn_pat_subj_neat,authored_synthetic
+REQ-0625,Connected coffee-maker apps need effortless scheduling controls enjoyable to use before bed.,Subjective,synthetic,iot,syn_pat_subj_enjoy,authored_synthetic
+REQ-0626,Security camera timeline scrubbers ought to feel fluid and satisfying on touchscreens.,Subjective,synthetic,iot,syn_pat_subj_satisfy,authored_synthetic
+REQ-0627,"Smart hearing-aid companion apps must present equalizer sliders in an approachable, friendly way.",Subjective,synthetic,iot,syn_pat_subj_friendly,authored_synthetic
+REQ-0628,"Maritime buoy telemetry portals need a sober, professional engineering aesthetic.",Subjective,synthetic,iot,syn_pat_subj_prof,authored_synthetic
+REQ-0629,"Indoor plant sensor alerts should use cheerful, empathetic messages when soil dries out.",Subjective,synthetic,iot,syn_pat_subj_cheer,authored_synthetic
+REQ-0630,Smart bike-helmet turn signals ought to appear stylish and eye-catching to traffic.,Subjective,synthetic,iot,syn_pat_subj_stylish,authored_synthetic
+REQ-0631,Building HVAC tenant portals must be hassle-free for office occupants adjusting comfort levels.,Subjective,synthetic,iot,syn_pat_subj_hassle,authored_synthetic
+REQ-0632,"Automated aquarium controllers need soothing, visually harmonious status rings.",Subjective,synthetic,iot,syn_pat_subj_sooth,authored_synthetic
+REQ-0633,Cold-chain compliance reports exported from gateways ought to look executive-ready.,Subjective,synthetic,iot,syn_pat_subj_exec,authored_synthetic
+REQ-0634,"Connected treadmill consoles must offer vibrant, motivating scenery modes.",Subjective,synthetic,iot,syn_pat_subj_vibrant,authored_synthetic
+REQ-0635,"Smart garage openers should notify users with reassuring, clear-sounding confirmation prompts.",Subjective,synthetic,iot,syn_pat_subj_reassur,authored_synthetic
+REQ-0636,The system shall freeze suspicious wire transfers when required by compliance analysts.,Incomplete,synthetic,banking,syn_pat_inc_when_req,authored_synthetic
+REQ-0637,Cardholders may request temporary credit limit increases under suitable conditions.,Incomplete,synthetic,banking,syn_pat_inc_suit_cond,authored_synthetic
+REQ-0638,High-value outgoing ACH batches must undergo additional verification if necessary.,Incomplete,synthetic,banking,syn_pat_inc_if_nec,authored_synthetic
+REQ-0639,"The banking portal shall support regional tax withholding forms, W-9, W-8BEN, etc.",Incomplete,synthetic,banking,syn_pat_inc_etc,authored_synthetic
+REQ-0640,Transaction archival retention intervals for commercial loan files are TBD.,Incomplete,synthetic,banking,syn_pat_inc_tbd,authored_synthetic
+REQ-0641,Overdraft fee calculation shall apply appropriate penalties according to account tier.,Incomplete,synthetic,banking,syn_pat_inc_approp,authored_synthetic
+REQ-0642,Offline POS terminals must reconcile queued card authorizations upon regaining network access.,Incomplete,synthetic,banking,syn_pat_inc_offline_rec,authored_synthetic
+REQ-0643,The fraud engine will escalate borderline risk scores to senior reviewers.,Incomplete,synthetic,banking,syn_pat_inc_esc_border,authored_synthetic
+REQ-0644,International remittance corridors shall enforce currency limits where applicable.,Incomplete,synthetic,banking,syn_pat_inc_where_app,authored_synthetic
+REQ-0645,Failed direct-debit settlements must be retried automatically until the clearing house responds.,Incomplete,synthetic,banking,syn_pat_inc_until_resp,authored_synthetic
+REQ-0646,Customers exceeding the grace period on installment loans will incur late charges.,Incomplete,synthetic,banking,syn_pat_inc_grace,authored_synthetic
+REQ-0647,The mobile wallet shall display localized legal disclosures depending on user region.,Incomplete,synthetic,banking,syn_pat_inc_dep_reg,authored_synthetic
+REQ-0648,Treasury sweep thresholds can be overridden by authorized bank personnel as needed.,Incomplete,synthetic,banking,syn_pat_inc_as_needed,authored_synthetic
+REQ-0649,Dormant accounts shall be closed or transferred to state custody after the statutory inactivity window.,Incomplete,synthetic,banking,syn_pat_inc_stat_win,authored_synthetic
+REQ-0650,System administrators must configure multi-currency rounding rules in the [settlement module] configuration screen.,Incomplete,synthetic,banking,syn_pat_inc_placeholder,authored_synthetic
+REQ-0651,"If a clearing partner gateway becomes unavailable, the payment router shall reroute or queue payouts as appropriate.",Incomplete,synthetic,banking,syn_pat_inc_as_approp,authored_synthetic
+REQ-0652,"AML alerts will incorporate behavioral anomalies, velocity spikes, cross-border hops, and so on.",Incomplete,synthetic,banking,syn_pat_inc_and_so_on,authored_synthetic
+REQ-0653,Loan officers may waive appraisal documentation for eligible preferred borrowers.,Incomplete,synthetic,banking,syn_pat_inc_elig,authored_synthetic
+REQ-0654,Audit trail exports shall mask sensitive customer attributes prior to external auditor delivery.,Incomplete,synthetic,banking,syn_pat_inc_mask_sens,authored_synthetic
+REQ-0655,The trading platform must halt automated order routing whenever market volatility crosses normal bounds.,Incomplete,synthetic,banking,syn_pat_inc_norm_bnds,authored_synthetic
+REQ-0656,Card PIN reset flows shall issue temporary credentials via verified channels where possible.,Incomplete,synthetic,banking,syn_pat_inc_where_poss,authored_synthetic
+REQ-0657,Open-banking API rate limits will scale according to partner subscription tier.,Incomplete,synthetic,banking,syn_pat_inc_tier_lim,authored_synthetic
+REQ-0658,The chargeback portal shall notify merchants of incoming disputes within the standard notice window.,Incomplete,synthetic,banking,syn_pat_inc_std_win,authored_synthetic
+REQ-0659,Account aggregation connectors must refresh external bank balances periodically or on user demand.,Incomplete,synthetic,banking,syn_pat_inc_or_demand,authored_synthetic
+REQ-0660,Escrow disbursement approvals require sign-off from designated stakeholders prior to payout.,Incomplete,synthetic,banking,syn_pat_inc_desig_stake,authored_synthetic
+REQ-0661,Cryptographic key rotation for vault databases will follow corporate infosec schedules.,Incomplete,synthetic,banking,syn_pat_inc_corp_sched,authored_synthetic
+REQ-0662,Branch cash drawers exceeding preset cash limits must trigger armored pickup requests.,Incomplete,synthetic,banking,syn_pat_inc_preset,authored_synthetic
+REQ-0663,Digital check signatures shall be validated against reference signatures stored on file.,Incomplete,synthetic,banking,syn_pat_inc_ref_sig,authored_synthetic
+REQ-0664,Mortgage rate-lock extensions may be granted in exceptional circumstances upon manager review.,Incomplete,synthetic,banking,syn_pat_inc_except,authored_synthetic
+REQ-0665,The core ledger shall archive historical journal entries to cold storage prior to permanent deletion.,Incomplete,synthetic,banking,syn_pat_inc_cold_del,authored_synthetic
+REQ-0666,Third-party wealth advisors can access client holdings using role scopes defined in Appendix X.,Incomplete,synthetic,banking,syn_pat_inc_appx,authored_synthetic
+REQ-0667,Real-time payment sanctions filters must quarantine flagged transfers pending manual disposition.,Incomplete,synthetic,banking,syn_pat_inc_pend_disp,authored_synthetic
+REQ-0668,Mobile push alerts for card spend can be customized by the cardholder for certain transaction categories.,Incomplete,synthetic,banking,syn_pat_inc_certain,authored_synthetic
+REQ-0669,The EHR shall alert attending clinicians if necessary when abnormal lab panels arrive.,Incomplete,synthetic,healthcare,syn_pat_inc_if_nec,authored_synthetic
+REQ-0670,Patient consent forms must be re-collected when required by state privacy rules.,Incomplete,synthetic,healthcare,syn_pat_inc_when_req,authored_synthetic
+REQ-0671,Telehealth sessions will automatically downgrade video bitrates under suitable network conditions.,Incomplete,synthetic,healthcare,syn_pat_inc_suit_cond,authored_synthetic
+REQ-0672,"Patient intake forms shall capture demographic fields including name, address, emergency contact, etc.",Incomplete,synthetic,healthcare,syn_pat_inc_etc,authored_synthetic
+REQ-0673,Exact cold-storage retention policies for pediatric radiology archives remain TBD.,Incomplete,synthetic,healthcare,syn_pat_inc_tbd,authored_synthetic
+REQ-0674,Clinical staff shall receive appropriate training before accessing controlled-substance prescribing screens.,Incomplete,synthetic,healthcare,syn_pat_inc_approp,authored_synthetic
+REQ-0675,Offline ambulance tablets must synchronize patient care reports once connectivity stabilizes.,Incomplete,synthetic,healthcare,syn_pat_inc_off_sync,authored_synthetic
+REQ-0676,Triage prioritization alerts will escalate deteriorating ICU patients to senior medical staff.,Incomplete,synthetic,healthcare,syn_pat_inc_esc_staff,authored_synthetic
+REQ-0677,Prescription refills for maintenance drugs may be auto-approved where permitted by clinic policy.,Incomplete,synthetic,healthcare,syn_pat_inc_where_perm,authored_synthetic
+REQ-0678,Laboratory specimen samples falling outside acceptable transport ranges must be quarantined.,Incomplete,synthetic,healthcare,syn_pat_inc_quar,authored_synthetic
+REQ-0679,Discharge medication instructions shall be translated into the patient's primary language as needed.,Incomplete,synthetic,healthcare,syn_pat_inc_as_needed,authored_synthetic
+REQ-0680,Hospital billing modules must apply regional insurance co-pay overrides depending on plan type.,Incomplete,synthetic,healthcare,syn_pat_inc_dep_plan,authored_synthetic
+REQ-0681,Bedside monitor waveforms will be buffered locally in the event of temporary server downtime.,Incomplete,synthetic,healthcare,syn_pat_inc_srv_down,authored_synthetic
+REQ-0682,Patient portal messages containing urgent keywords should be routed to the appropriate care team.,Incomplete,synthetic,healthcare,syn_pat_inc_approp_team,authored_synthetic
+REQ-0683,Immunization schedules shall reference vaccine guidelines configured in the [clinical rules] table.,Incomplete,synthetic,healthcare,syn_pat_inc_placeholder,authored_synthetic
+REQ-0684,Surgical schedule conflicts must be resolved manually or automatically as appropriate.,Incomplete,synthetic,healthcare,syn_pat_inc_as_approp,authored_synthetic
+REQ-0685,"Medical device telemetry logs shall record vitals such as SpO2, heart rate, blood pressure, and so on.",Incomplete,synthetic,healthcare,syn_pat_inc_and_so_on,authored_synthetic
+REQ-0686,Research coordinators may export de-identified trial cohorts for eligible approved studies.,Incomplete,synthetic,healthcare,syn_pat_inc_elig,authored_synthetic
+REQ-0687,PHI audit logs must be purged after the regulatory preservation period expires.,Incomplete,synthetic,healthcare,syn_pat_inc_purge,authored_synthetic
+REQ-0688,Wearable fall detectors shall contact emergency responders unless the patient cancels the alert.,Incomplete,synthetic,healthcare,syn_pat_inc_cancel_win,authored_synthetic
+REQ-0689,Pharmacy inventory thresholds must trigger automated distributor reorders when stock drops below preset minimums.,Incomplete,synthetic,healthcare,syn_pat_inc_preset,authored_synthetic
+REQ-0690,Pathology addenda may be appended to signed reports by authorized laboratory personnel.,Incomplete,synthetic,healthcare,syn_pat_inc_auth_pers,authored_synthetic
+REQ-0691,"Outpatient appointment reminders will dispatch via SMS, voice call, or email where possible.",Incomplete,synthetic,healthcare,syn_pat_inc_where_poss,authored_synthetic
+REQ-0692,Organ-transplant matching alerts shall prioritize urgent recipients according to clinical urgency tiers.,Incomplete,synthetic,healthcare,syn_pat_inc_tiers,authored_synthetic
+REQ-0693,Clinician session timeouts may be extended in operating rooms during active procedures.,Incomplete,synthetic,healthcare,syn_pat_inc_or_ext,authored_synthetic
+REQ-0694,Genomic variant pipelines must apply quality filters before surfacing findings to geneticists.,Incomplete,synthetic,healthcare,syn_pat_inc_qfilt,authored_synthetic
+REQ-0695,"Insurance prior-authorization attachments will include clinical notes, imaging summaries, among other records.",Incomplete,synthetic,healthcare,syn_pat_inc_among,authored_synthetic
+REQ-0696,Blood-bank units nearing expiration shall be flagged for priority clinical allocation.,Incomplete,synthetic,healthcare,syn_pat_inc_near_exp,authored_synthetic
+REQ-0697,Nurse call-bell escalations will page backup responders if the primary nurse does not respond.,Incomplete,synthetic,healthcare,syn_pat_inc_no_resp,authored_synthetic
+REQ-0698,Tele-ICU video cameras may be muted temporarily by patients under certain privacy protocols.,Incomplete,synthetic,healthcare,syn_pat_inc_certain,authored_synthetic
+REQ-0699,Hospital disaster mode shall disable non-essential EHR modules to preserve core care workflows.,Incomplete,synthetic,healthcare,syn_pat_inc_noness,authored_synthetic
+REQ-0700,Clinical trial blinding codes can only be broken by designated safety officers in emergencies.,Incomplete,synthetic,healthcare,syn_pat_inc_emerg,authored_synthetic
+REQ-0701,Specimen transport couriers must log chain-of-custody handoffs at required checkpoints.,Incomplete,synthetic,healthcare,syn_pat_inc_req_chk,authored_synthetic
+REQ-0702,The checkout service shall display alternative payment options if necessary during gateway maintenance.,Incomplete,synthetic,e-commerce,syn_pat_inc_if_nec,authored_synthetic
+REQ-0703,High-risk marketplace orders must undergo manual verification when required by fraud ops.,Incomplete,synthetic,e-commerce,syn_pat_inc_when_req,authored_synthetic
+REQ-0704,Promotional banner widgets will personalize product recommendations under suitable browsing conditions.,Incomplete,synthetic,e-commerce,syn_pat_inc_suit_cond,authored_synthetic
+REQ-0705,"Marketplace sellers must supply product metadata such as brand, dimensions, weight, material, etc.",Incomplete,synthetic,e-commerce,syn_pat_inc_etc,authored_synthetic
+REQ-0706,Maximum SKU media upload quotas per storefront vendor tier are currently TBD.,Incomplete,synthetic,e-commerce,syn_pat_inc_tbd,authored_synthetic
+REQ-0707,Order cancellation requests shall apply appropriate restocking fees based on item category.,Incomplete,synthetic,e-commerce,syn_pat_inc_approp,authored_synthetic
+REQ-0708,Flash sale inventory holds will automatically release back to stock after a brief inactivity period.,Incomplete,synthetic,e-commerce,syn_pat_inc_brief_inact,authored_synthetic
+REQ-0709,Unresolved buyer-seller disputes must escalate to marketplace trust-and-safety specialists.,Incomplete,synthetic,e-commerce,syn_pat_inc_esc_disp,authored_synthetic
+REQ-0710,International duties and customs fees shall be calculated at checkout where applicable.,Incomplete,synthetic,e-commerce,syn_pat_inc_where_app,authored_synthetic
+REQ-0711,Failed subscription renewals will be retried by the billing worker until payment succeeds or expires.,Incomplete,synthetic,e-commerce,syn_pat_inc_until_succ,authored_synthetic
+REQ-0712,Seller payouts may be delayed if return rates exceed platform quality thresholds.,Incomplete,synthetic,e-commerce,syn_pat_inc_qual_thresh,authored_synthetic
+REQ-0713,Storefront shipping calculators shall display regional carrier methods depending on destination.,Incomplete,synthetic,e-commerce,syn_pat_inc_dep_dest,authored_synthetic
+REQ-0714,Customer loyalty points can be redeemed for merchandise or partner vouchers as needed.,Incomplete,synthetic,e-commerce,syn_pat_inc_as_needed,authored_synthetic
+REQ-0715,Abandoned cart reminder intervals shall be configured in the [marketing config] administration panel.,Incomplete,synthetic,e-commerce,syn_pat_inc_placeholder,authored_synthetic
+REQ-0716,Damaged return claims may be refunded immediately or routed for warehouse inspection as appropriate.,Incomplete,synthetic,e-commerce,syn_pat_inc_as_approp,authored_synthetic
+REQ-0717,"Marketplace catalogs must support digital items, physical goods, gift subscriptions, and so on.",Incomplete,synthetic,e-commerce,syn_pat_inc_and_so_on,authored_synthetic
+REQ-0718,VIP wholesale discounts apply only to qualifying bulk orders placed by verified accounts.,Incomplete,synthetic,e-commerce,syn_pat_inc_qual_bulk,authored_synthetic
+REQ-0719,Guest checkout carts shall be purged from temporary caches after an idle retention window.,Incomplete,synthetic,e-commerce,syn_pat_inc_idle_ret,authored_synthetic
+REQ-0720,The search ranker must demote listings whose fulfillment metrics fall below standard expectations.,Incomplete,synthetic,e-commerce,syn_pat_inc_std_exp,authored_synthetic
+REQ-0721,Split shipments will notify customers via email or SMS where possible.,Incomplete,synthetic,e-commerce,syn_pat_inc_where_poss,authored_synthetic
+REQ-0722,Price-drop alerts shall throttle duplicate messages during volatile vendor repricing.,Incomplete,synthetic,e-commerce,syn_pat_inc_throt_vol,authored_synthetic
+REQ-0723,Courier tracking webhooks will update order statuses to reflect intermediate transit milestones.,Incomplete,synthetic,e-commerce,syn_pat_inc_inter_mil,authored_synthetic
+REQ-0724,"Product review moderation filters shall flag profanity, spam links, competitor mentions, among others.",Incomplete,synthetic,e-commerce,syn_pat_inc_among,authored_synthetic
+REQ-0725,Warehouse pick-lists must prioritize expedited orders ahead of standard ground shipments.,Incomplete,synthetic,e-commerce,syn_pat_inc_prior_exp,authored_synthetic
+REQ-0726,Gift cards purchased in promotional bundles expire according to applicable regional consumer laws.,Incomplete,synthetic,e-commerce,syn_pat_inc_reg_law,authored_synthetic
+REQ-0727,Live chat escalations from automated bots should connect shoppers to available support agents.,Incomplete,synthetic,e-commerce,syn_pat_inc_avail_agt,authored_synthetic
+REQ-0728,Merchant API keys must be rotated periodically to maintain marketplace security compliance.,Incomplete,synthetic,e-commerce,syn_pat_inc_rot_per,authored_synthetic
+REQ-0729,Back-in-stock notifications will be batched so eager subscribers receive alerts fairly.,Incomplete,synthetic,e-commerce,syn_pat_inc_batch_fair,authored_synthetic
+REQ-0730,Tax-exempt institutional buyers must upload valid certificates before placing orders.,Incomplete,synthetic,e-commerce,syn_pat_inc_val_cert,authored_synthetic
+REQ-0731,B2B purchase orders exceeding departmental budgets require secondary approval before dispatch.,Incomplete,synthetic,e-commerce,syn_pat_inc_sec_app,authored_synthetic
+REQ-0732,Fulfillment centers can reroute delayed packages to alternate carriers during peak congestion.,Incomplete,synthetic,e-commerce,syn_pat_inc_alt_car,authored_synthetic
+REQ-0733,Dynamic pricing engines shall cap automated markdowns within preset margin guardrails.,Incomplete,synthetic,e-commerce,syn_pat_inc_preset,authored_synthetic
+REQ-0734,Product bundle inventory must deduct component SKUs properly when stock levels change.,Incomplete,synthetic,e-commerce,syn_pat_inc_prop,authored_synthetic
+REQ-0735,The LMS shall permit instructors to extend assignment deadlines if necessary for individual learners.,Incomplete,synthetic,education,syn_pat_inc_if_nec,authored_synthetic
+REQ-0736,Proctoring flags must trigger manual exam review when required by departmental policy.,Incomplete,synthetic,education,syn_pat_inc_when_req,authored_synthetic
+REQ-0737,Students may switch lab sections online under suitable enrollment conditions.,Incomplete,synthetic,education,syn_pat_inc_suit_cond,authored_synthetic
+REQ-0738,"Course export archives shall package syllabi, lecture decks, quiz banks, discussion logs, etc.",Incomplete,synthetic,education,syn_pat_inc_etc,authored_synthetic
+REQ-0739,Maximum storage quotas per student portfolio workspace are currently TBD.,Incomplete,synthetic,education,syn_pat_inc_tbd,authored_synthetic
+REQ-0740,Plagiarism alerts shall notify appropriate academic integrity officers upon threshold breach.,Incomplete,synthetic,education,syn_pat_inc_approp,authored_synthetic
+REQ-0741,Offline mobile course downloads will sync quiz progress once campus Wi-Fi reconnects.,Incomplete,synthetic,education,syn_pat_inc_off_sync,authored_synthetic
+REQ-0742,Grade appeals submitted by students must escalate to departmental review committees.,Incomplete,synthetic,education,syn_pat_inc_esc_comm,authored_synthetic
+REQ-0743,Closed captions for uploaded seminar videos shall be reviewed manually where possible.,Incomplete,synthetic,education,syn_pat_inc_where_poss,authored_synthetic
+REQ-0744,Virtual lab containers will remain active until the student finishes or the session times out.,Incomplete,synthetic,education,syn_pat_inc_until_to,authored_synthetic
+REQ-0745,Late submission penalties may be waived for documented medical or family emergencies.,Incomplete,synthetic,education,syn_pat_inc_waived,authored_synthetic
+REQ-0746,Transcript issuance fees shall vary depending on student enrollment status and delivery mode.,Incomplete,synthetic,education,syn_pat_inc_dep_mode,authored_synthetic
+REQ-0747,Teaching assistants can be granted grading permissions across course sections as needed.,Incomplete,synthetic,education,syn_pat_inc_as_needed,authored_synthetic
+REQ-0748,Prerequisite waiver rules must be maintained inside the [registrar rules] module.,Incomplete,synthetic,education,syn_pat_inc_placeholder,authored_synthetic
+REQ-0749,Course waitlist offers will advance automatically or require advisor approval as appropriate.,Incomplete,synthetic,education,syn_pat_inc_as_approp,authored_synthetic
+REQ-0750,"Student portfolios should support research papers, slide decks, code notebooks, and so on.",Incomplete,synthetic,education,syn_pat_inc_and_so_on,authored_synthetic
+REQ-0751,Scholarship renewal audits must evaluate academic standing for eligible recipients.,Incomplete,synthetic,education,syn_pat_inc_elig,authored_synthetic
+REQ-0752,Inactive guest audit accounts shall be archived prior to semester rollover.,Incomplete,synthetic,education,syn_pat_inc_arch_roll,authored_synthetic
+REQ-0753,Autograder sandboxes must terminate runaway student code exceeding normal resource limits.,Incomplete,synthetic,education,syn_pat_inc_norm_lim,authored_synthetic
+REQ-0754,Library course reserves shall enforce copyright viewing limits where applicable.,Incomplete,synthetic,education,syn_pat_inc_where_app,authored_synthetic
+REQ-0755,Disability accommodations may adjust exam durations or display formats for qualifying students.,Incomplete,synthetic,education,syn_pat_inc_qual_stu,authored_synthetic
+REQ-0756,Attendance check-in tolerances will be configured by individual instructors for their classes.,Incomplete,synthetic,education,syn_pat_inc_ind_inst,authored_synthetic
+REQ-0757,"Degree audit reports shall flag missing electives, capstone credits, lab hours, among other items.",Incomplete,synthetic,education,syn_pat_inc_among,authored_synthetic
+REQ-0758,Faculty sabbatical workflows must route leave requests through appropriate university approvers.,Incomplete,synthetic,education,syn_pat_inc_approp_app,authored_synthetic
+REQ-0759,Alumni email forwarding addresses expire after an institutional transition period.,Incomplete,synthetic,education,syn_pat_inc_trans_per,authored_synthetic
+REQ-0760,Peer review rubrics can randomize reviewer assignments while respecting conflict-of-interest rules.,Incomplete,synthetic,education,syn_pat_inc_coi,authored_synthetic
+REQ-0761,Campus emergency notifications will target affected buildings or entire campuses based on incident severity.,Incomplete,synthetic,education,syn_pat_inc_inc_sev,authored_synthetic
+REQ-0762,Research IRB ethics protocols require periodic renewal reviews before expiration.,Incomplete,synthetic,education,syn_pat_inc_per_ren,authored_synthetic
+REQ-0763,Automated grading scripts should grant partial credit for near-matching outputs under certain criteria.,Incomplete,synthetic,education,syn_pat_inc_certain,authored_synthetic
+REQ-0764,Classroom AV equipment reservations may be canceled by facilities staff during priority events.,Incomplete,synthetic,education,syn_pat_inc_prio_evt,authored_synthetic
+REQ-0765,Student discussion posts violating community guidelines must be quarantined pending review.,Incomplete,synthetic,education,syn_pat_inc_pend_rev,authored_synthetic
+REQ-0766,MOOC completion badges shall unlock once learners satisfy minimum participation benchmarks.,Incomplete,synthetic,education,syn_pat_inc_bench,authored_synthetic
+REQ-0767,Parent portal permissions must restrict grade visibility once students reach legal adulthood.,Incomplete,synthetic,education,syn_pat_inc_adult,authored_synthetic
+REQ-0768,Edge nodes shall buffer sensor readings locally if necessary during uplink congestion.,Incomplete,synthetic,iot,syn_pat_inc_if_nec,authored_synthetic
+REQ-0769,OTA firmware updates must pause automatically when required by active industrial operations.,Incomplete,synthetic,iot,syn_pat_inc_when_req,authored_synthetic
+REQ-0770,Smart HVAC schedules will enter eco-saving setbacks under suitable occupancy conditions.,Incomplete,synthetic,iot,syn_pat_inc_suit_cond,authored_synthetic
+REQ-0771,"Fleet telematics units shall report diagnostics including RPM, fuel level, coolant temp, DTC codes, etc.",Incomplete,synthetic,iot,syn_pat_inc_etc,authored_synthetic
+REQ-0772,Maximum offline ring-buffer capacities for agricultural gateway flash storage are TBD.,Incomplete,synthetic,iot,syn_pat_inc_tbd,authored_synthetic
+REQ-0773,Predictive vibration models must raise appropriate maintenance alerts on anomalous bearings.,Incomplete,synthetic,iot,syn_pat_inc_approp,authored_synthetic
+REQ-0774,Disconnected wearable trackers shall reconcile step logs once Bluetooth pairing is restored.,Incomplete,synthetic,iot,syn_pat_inc_ble_rec,authored_synthetic
+REQ-0775,Critical cold-chain temperature breaches must escalate to regional facility directors.,Incomplete,synthetic,iot,syn_pat_inc_esc_dir,authored_synthetic
+REQ-0776,Smart streetlights shall dim dynamically during late-night hours where permitted by municipal code.,Incomplete,synthetic,iot,syn_pat_inc_where_perm,authored_synthetic
+REQ-0777,Autonomous irrigation valves will remain open until soil saturation stabilizes.,Incomplete,synthetic,iot,syn_pat_inc_until_stab,authored_synthetic
+REQ-0778,EV fast chargers may throttle power delivery dynamically depending on transformer load.,Incomplete,synthetic,iot,syn_pat_inc_dep_load,authored_synthetic
+REQ-0779,Drone geofence polygons can be updated remotely by authorized fleet dispatchers as needed.,Incomplete,synthetic,iot,syn_pat_inc_as_needed,authored_synthetic
+REQ-0780,Device provisioning scripts shall inject root certificates from the [PKI endpoint] service.,Incomplete,synthetic,iot,syn_pat_inc_placeholder,authored_synthetic
+REQ-0781,Bootloaders must execute factory diagnostics or revert to backup banks as appropriate.,Incomplete,synthetic,iot,syn_pat_inc_as_approp,authored_synthetic
+REQ-0782,"Smart home hubs shall support Matter, Zigbee, Thread, BLE mesh devices, and so on.",Incomplete,synthetic,iot,syn_pat_inc_and_so_on,authored_synthetic
+REQ-0783,Sensors reporting metrics outside normal calibration bounds must be flagged and isolated.,Incomplete,synthetic,iot,syn_pat_inc_cal_bnds,authored_synthetic
+REQ-0784,Firmware rollback timers can be deferred by plant supervisors during scheduled production runs.,Incomplete,synthetic,iot,syn_pat_inc_defer,authored_synthetic
+REQ-0785,Dashcam event clips shall overwrite older segments once storage reaches capacity limits.,Incomplete,synthetic,iot,syn_pat_inc_cap_lim,authored_synthetic
+REQ-0786,Smart water meters must detect suspected pipe leaks and alert homeowners where possible.,Incomplete,synthetic,iot,syn_pat_inc_where_poss,authored_synthetic
+REQ-0787,Substation protection relays shall trip circuit breakers within standard fault-clearing intervals.,Incomplete,synthetic,iot,syn_pat_inc_std_int,authored_synthetic
+REQ-0788,Battery-powered trackers must reduce GPS polling cadence once battery enters low-power territory.,Incomplete,synthetic,iot,syn_pat_inc_low_pwr,authored_synthetic
+REQ-0789,Robotic safety curtains shall lock equipment until an operator clears the hazard.,Incomplete,synthetic,iot,syn_pat_inc_clr_haz,authored_synthetic
+REQ-0790,"Telemetry compression routines must discard redundant status flags, debug counters, among other fields.",Incomplete,synthetic,iot,syn_pat_inc_among,authored_synthetic
+REQ-0791,Warehouse AGVs should reroute around temporary aisle blockages using local coordination rules.,Incomplete,synthetic,iot,syn_pat_inc_loc_rule,authored_synthetic
+REQ-0792,Medical fridge RFID readers will verify cold-room inventory periodically or after door events.,Incomplete,synthetic,iot,syn_pat_inc_or_door,authored_synthetic
+REQ-0793,Certificate revocation lists on edge brokers must sync before stale credentials become risky.,Incomplete,synthetic,iot,syn_pat_inc_crl_sync,authored_synthetic
+REQ-0794,Smart door locks shall grant temporary guest PINs subject to host-defined validity constraints.,Incomplete,synthetic,iot,syn_pat_inc_host_val,authored_synthetic
+REQ-0795,Marine buoy sensors must switch to emergency satellite beacons under extreme storm alerts.,Incomplete,synthetic,iot,syn_pat_inc_storm,authored_synthetic
+REQ-0796,Air quality monitors shall purge optical chambers following prolonged particulate exposure.,Incomplete,synthetic,iot,syn_pat_inc_prol_exp,authored_synthetic
+REQ-0797,Smart parking sensors can calibrate baseline magnetic fields automatically during empty periods.,Incomplete,synthetic,iot,syn_pat_inc_empty_per,authored_synthetic
+REQ-0798,Industrial CNC controllers must pause tool paths if coolant telemetry exhibits unexpected anomalies.,Incomplete,synthetic,iot,syn_pat_inc_unexp,authored_synthetic
+REQ-0799,Satellite asset trackers shall disable non-essential radios during extended storage modes.,Incomplete,synthetic,iot,syn_pat_inc_noness,authored_synthetic
+REQ-0800,Edge gateways will forward security intrusion events to upstream SIEM collectors.,Incomplete,synthetic,iot,syn_pat_inc_siem,authored_synthetic
