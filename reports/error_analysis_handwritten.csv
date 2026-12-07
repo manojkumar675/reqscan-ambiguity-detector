@@ -1,0 +1,8 @@
+id,domain,avoids_obvious_keywords,true_label,predicted_label,text,rule_detected_classes
+HW-0010,e-commerce,False,Clear,Incomplete,Marketplace vendor settlement CSV reports shall follow ISO 8601 date formatting and balance gross sales minus fees and refunds to exact cent precision.,
+HW-0037,enterprise_it,True,Vague,Incomplete,Packet retransmission backoff must escalate gradually under congestion.,Vague
+HW-0038,e-commerce,True,Vague,Subjective,The mobile checkout flow ought to feel snappy on mid-range handsets.,Vague
+HW-0039,healthcare,True,Vague,Incomplete,Background sync jobs will consume negligible battery over an overnight cycle.,Vague
+HW-0055,enterprise_it,True,Subjective,Vague,Dashboard color palettes should harmonize cleanly across dark and light modes.,
+HW-0072,enterprise_it,False,Incomplete,Clear,Enterprise SSO login flows must enforce adaptive step-up challenges under suspicious circumstances.,
+HW-0073,banking,True,Incomplete,Vague,The payment service shall retry failed settlements until the gateway stabilizes.,Incomplete

@@ -1,0 +1,14 @@
+Model: Random Forest | Split: heldout_test (n=160)
+Accuracy: 0.8063 | Macro-F1: 0.8052
+
+              precision    recall  f1-score   support
+
+       Clear     0.8537    0.8750    0.8642        40
+       Vague     0.8000    0.8000    0.8000        40
+  Subjective     0.8537    0.8750    0.8642        40
+  Incomplete     0.7105    0.6750    0.6923        40
+
+    accuracy                         0.8063       160
+   macro avg     0.8045    0.8062    0.8052       160
+weighted avg     0.8045    0.8063    0.8052       160
+

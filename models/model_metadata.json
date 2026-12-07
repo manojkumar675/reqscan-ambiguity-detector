@@ -1,0 +1,40 @@
+{
+  "random_seed": 42,
+  "classes": [
+    "Clear",
+    "Vague",
+    "Subjective",
+    "Incomplete"
+  ],
+  "default_model_name": "Linear SVM",
+  "clear_winner": false,
+  "within_1_sd_models": [
+    "Linear SVM",
+    "Logistic Regression"
+  ],
+  "pairwise_vs_top": {
+    "Logistic Regression": {
+      "mean_diff_from_top": 0.01675205838455207,
+      "reference_1_sd": 0.03437882644115172,
+      "paired_fold_diff_std": 0.021448862840336962,
+      "within_1_sd": true
+    },
+    "Random Forest": {
+      "mean_diff_from_top": 0.07384048317204839,
+      "reference_1_sd": 0.04422278806231304,
+      "paired_fold_diff_std": 0.0722775294400867,
+      "within_1_sd": false
+    }
+  },
+  "selection_criterion": "5-fold StratifiedGroupKFold CV mean macro-F1 on training split",
+  "selection_note": "Top models are within 1 standard deviation of each other in 5-fold CV (Linear SVM, Logistic Regression); differences are within CV noise, so no single model is claimed statistically best. Linear SVM is saved as the default tie-break artifact.",
+  "default_cv_f1_macro": 0.8230527701398614,
+  "model_files": {
+    "Logistic Regression": "logistic_regression.joblib",
+    "Linear SVM": "linear_svm.joblib",
+    "Random Forest": "random_forest.joblib"
+  },
+  "default_model_file": "best_model.joblib",
+  "train_rows": 640,
+  "heldout_test_rows": 160
+}

@@ -1,0 +1,14 @@
+Model: Linear SVM | Split: heldout_test (n=160)
+Accuracy: 0.8625 | Macro-F1: 0.8570
+
+              precision    recall  f1-score   support
+
+       Clear     0.7755    0.9500    0.8539        40
+       Vague     0.8478    0.9750    0.9070        40
+  Subjective     1.0000    0.9250    0.9610        40
+  Incomplete     0.8571    0.6000    0.7059        40
+
+    accuracy                         0.8625       160
+   macro avg     0.8701    0.8625    0.8570       160
+weighted avg     0.8701    0.8625    0.8570       160
+

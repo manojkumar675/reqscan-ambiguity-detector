@@ -1,0 +1,14 @@
+Model: Logistic Regression | Split: heldout_test (n=160)
+Accuracy: 0.8750 | Macro-F1: 0.8726
+
+              precision    recall  f1-score   support
+
+       Clear     0.7917    0.9500    0.8636        40
+       Vague     0.8837    0.9500    0.9157        40
+  Subjective     1.0000    0.9250    0.9610        40
+  Incomplete     0.8438    0.6750    0.7500        40
+
+    accuracy                         0.8750       160
+   macro avg     0.8798    0.8750    0.8726       160
+weighted avg     0.8798    0.8750    0.8726       160
+
